@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BTS ARIRANG Surprise Song Predictions: Singapore &amp; Jakarta</title>
+<meta name="robots" content="noindex">
+<style>
+  /* ARIRANG red on warm hanji paper; dark mode = ink + red */
+  :root {
+    color-scheme: light;
+    --surface-0: #f7f0e6; --surface-1: #fffcf7; --line: #eadccb; --grid: #f1e6d7;
+    --text-primary: #23140f; --text-secondary: #6e5a52; --text-tertiary: #9b857c;
+    --series-1: #c8102e; --red-deep: #8f0b20; --red-hero: #b3122e;
+    --good: #2f7d32; --gold: #9a7417; --accent: #c8102e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      color-scheme: dark;
+      --surface-0: #120909; --surface-1: #1d1010; --line: #3b2424; --grid: #2b1919;
+      --text-primary: #f6ece7; --text-secondary: #c6aea7; --text-tertiary: #927a73;
+      --series-1: #f0435a; --red-deep: #5c0714; --red-hero: #8f0b20;
+      --good: #5fbf63; --gold: #d9ac45; --accent: #ff6b7e;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--surface-0); color: var(--text-primary);
+         font: 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; }
+  main { max-width: 980px; margin: 0 auto; padding: 0 20px 80px; }
+  .hero { position: relative; overflow: hidden; color: #fff8f2;
+          background: radial-gradient(120% 140% at 85% -10%, #e0283f 0%, var(--red-hero) 45%, var(--red-deep) 100%); }
+  .hero::before { content: ""; position: absolute; inset: 0; opacity: .13; pointer-events: none;
+    background-image: radial-gradient(circle at center, transparent 0 17px, #fff 17px 18px, transparent 18px 26px, #fff 26px 27px, transparent 27px);
+    background-size: 64px 64px; }
+  .hero::after { content: ""; position: absolute; right: -90px; top: -90px; width: 360px; height: 360px; border-radius: 50%;
+    border: 2px solid rgba(255,255,255,.22); box-shadow: 0 0 0 28px rgba(255,255,255,.05), 0 0 0 58px rgba(255,255,255,.04); }
+  .hero-inner { position: relative; max-width: 980px; margin: 0 auto; padding: 44px 20px 92px; }
+  .eyebrow { font-size: 12px; letter-spacing: .18em; text-transform: uppercase; opacity: .85; font-weight: 600; }
+  .hero h1 { font-size: clamp(28px, 4.6vw, 44px); line-height: 1.08; margin: 10px 0 12px; letter-spacing: -0.02em; max-width: 760px; }
+  .hero .sub { color: rgba(255,248,242,.88); max-width: 720px; }
+  .hero .pill { display: inline-block; margin-top: 14px; font-size: 13px; padding: 4px 12px; border-radius: 999px;
+                border: 1px solid rgba(255,255,255,.45); background: rgba(255,255,255,.08); }
+  .method { margin-top: 22px; padding: 16px 18px; border-radius: 14px; max-width: 820px;
+            background: rgba(20, 0, 4, .22); border: 1px solid rgba(255,255,255,.18); backdrop-filter: blur(4px); }
+  .method-title { font-size: 11px; letter-spacing: .18em; text-transform: uppercase; opacity: .8; font-weight: 700; margin-bottom: 8px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip { font-size: 12.5px; padding: 3px 10px; border-radius: 999px; border: 1px solid rgba(255,255,255,.35); color: #fff8f2; white-space: nowrap; }
+  .chip.strong { background: #fff8f2; color: var(--red-deep); border-color: #fff8f2; font-weight: 700; }
+  .method-line { margin: 12px 0 0; font-size: 14px; color: rgba(255,248,242,.9); }
+  .method-line a { color: #fff; font-weight: 700; white-space: nowrap; }
+  main > .kpis:first-child { margin-top: -62px; position: relative; }
+  .kpi { box-shadow: 0 6px 18px rgba(80, 10, 20, .08); }
+  .kpi b { color: var(--series-1); }
+  section h2 { display: flex; align-items: center; gap: 10px; }
+  section h2::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--series-1); flex: none;
+                       box-shadow: 0 0 0 3px color-mix(in srgb, var(--series-1) 22%, transparent); }
+  .steps { counter-reset: step; list-style: none; padding: 0; margin: 14px 0 0; }
+  .steps > li { counter-increment: step; position: relative; padding: 0 0 16px 44px; }
+  .steps > li::before { content: counter(step); position: absolute; left: 0; top: -1px; width: 28px; height: 28px; border-radius: 50%;
+                        background: var(--series-1); color: #fff; font-weight: 700; font-size: 14px; display: grid; place-items: center; }
+  .steps > li > b { display: block; font-size: 15.5px; margin-bottom: 2px; }
+  .steps ul { margin: 6px 0 0; padding-left: 18px; }
+  .steps li li { margin-bottom: 4px; }
+  .callout { border-left: 3px solid var(--series-1); background: var(--surface-0); padding: 10px 14px; border-radius: 0 8px 8px 0; margin: 8px 0; }
+  h1 { font-size: 28px; line-height: 1.2; margin: 0 0 6px; letter-spacing: -0.01em; }
+  h2 { font-size: 19px; margin: 0 0 4px; }
+  h3 { font-size: 15px; margin: 16px 0 8px; }
+  p { margin: 0 0 10px; }
+  .sub { color: var(--text-secondary); }
+  .small { font-size: 13px; color: var(--text-secondary); }
+  section { background: var(--surface-1); border: 1px solid var(--line); border-radius: 12px;
+            padding: 22px; margin-top: 18px; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-top: 18px; }
+  .kpi { background: var(--surface-1); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+  .kpi b { display: block; font-size: 26px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+  .kpi span { font-size: 13px; color: var(--text-secondary); }
+  .tabs { display: flex; gap: 6px; flex-wrap: wrap; margin: 12px 0 14px; }
+  .tabs button { font: inherit; font-size: 14px; padding: 6px 14px; border-radius: 999px; cursor: pointer;
+                 border: 1px solid var(--line); background: transparent; color: var(--text-primary); }
+  .tabs button[aria-pressed="true"] { background: var(--series-1); color: #fff; border-color: var(--series-1); }
+  .bars { display: grid; grid-template-columns: minmax(130px, 34%) 1fr 56px; gap: 4px 10px; align-items: center; }
+  .bars .lbl { font-size: 14px; line-height: 1.25; padding: 2px 0; }
+  .bars .lbl small { display: block; font-size: 11.5px; color: var(--text-tertiary); }
+  .track { position: relative; height: 18px; cursor: default; }
+  .track::before { content: ""; position: absolute; inset: 8px 0; background: var(--grid); border-radius: 1px; }
+  .bar { position: absolute; left: 0; top: 3px; height: 12px; background: var(--series-1); border-radius: 0 4px 4px 0; }
+  .track:hover .bar { filter: brightness(1.12); }
+  .val { font-size: 13px; text-align: right; font-variant-numeric: tabular-nums; color: var(--text-secondary); }
+  .badge { display: inline-block; font-size: 10.5px; font-weight: 700; letter-spacing: .04em; padding: 0 6px;
+           border-radius: 4px; border: 1px solid var(--accent); background: var(--accent); color: #fff; margin-left: 6px; vertical-align: 1px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-weight: 600; color: var(--text-secondary); font-size: 12.5px; }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tr.best td { font-weight: 600; }
+  .scroll { overflow-x: auto; }
+  .ok { color: var(--good); font-weight: 600; } .miss { color: var(--text-tertiary); }
+  #tip { position: fixed; pointer-events: none; z-index: 10; background: var(--text-primary); color: var(--surface-1);
+         font-size: 13px; padding: 7px 10px; border-radius: 8px; max-width: 280px; opacity: 0; transition: opacity .08s; }
+  svg text { fill: var(--text-secondary); font-size: 11px; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  @media (max-width: 720px) { .grid2 { grid-template-columns: 1fr; } .bars { grid-template-columns: 42% 1fr 48px; } }
+  details summary { cursor: pointer; color: var(--text-secondary); font-size: 14px; }
+  code { font-size: 13px; background: var(--grid); padding: 1px 5px; border-radius: 4px; }
+  .filters { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 10px; }
+  .filters input, .filters select { font: inherit; font-size: 14px; padding: 6px 10px; border-radius: 8px;
+    border: 1px solid var(--line); background: var(--surface-1); color: var(--text-primary); }
+  .filters input { flex: 1; min-width: 200px; }
+  table.hist { min-width: 720px; } #cmpTable { min-width: 640px; } #mcdaTable { min-width: 680px; }
+  table.hist td.grp:nth-child(3) { white-space: nowrap; }
+  table.hist td.grp { font-weight: 600; border-right: 1px solid var(--line); background: var(--surface-0); }
+  table.hist tr.first td { border-top: 2px solid var(--line); }
+  .badge.debut { border-color: var(--gold); background: transparent; color: var(--gold); }
+  footer { margin-top: 26px; text-align: center; font-size: 12.5px; color: var(--text-tertiary); }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">BTS World Tour ARIRANG · Surprise Song Forecast</div>
+    <h1>Singapore &amp; Jakarta: which surprise songs are coming?</h1>
+    <p class="sub" id="lede">Loading…</p>
+    <span class="pill">Singapore 17 · 19 · 20 · 22 Dec &nbsp;·&nbsp; Jakarta 26 · 27 · 29 Dec</span>
+    <div class="method">
+      <div class="method-title">Built with</div>
+      <div class="chips">
+        <span class="chip strong">Bayesian Dynamic-Weighted Plackett–Luce</span>
+        <span class="chip">Recency Decay</span>
+        <span class="chip">Soft-Cap Regularization</span>
+        <span class="chip">Debut Gating</span>
+        <span class="chip">Fan-Vote Prior</span>
+        <span class="chip">MCDA Weighted Scoring</span>
+        <span class="chip">Laplace Posterior</span>
+        <span class="chip">Monte Carlo · 6,000 sims</span>
+        <span class="chip">Rolling-Origin Backtest</span>
+        <span class="chip" id="chipModels">Model Comparison · 7 models</span>
+      </div>
+      <p class="method-line">A Bayesian ranking model that learns how BTS pick surprise songs (favourites, cooldowns after a song is played, limits on repeats, fan demand and tour debuts), checked against past shows it never saw, then simulated show by show for Singapore and Jakarta.
+        <a href="#explain">How it works →</a></p>
+    </div>
+  </div>
+</header>
+<main>
+
+  <div class="kpis" id="kpis"></div>
+
+  <section>
+    <h2>Chance of being played</h2>
+    <p class="small">Chance a song is played <b>at least once</b> in that city (all shows combined), from 6,000 posterior simulations. Bars are scaled to the top song. <span class="badge">NEW</span> = not played yet on this tour (one of the 12 MCDA picks).</p>
+    <div class="tabs" id="cityTabs" role="group" aria-label="Pick a city"></div>
+    <p class="small" id="cityNote"></p>
+    <div class="bars" id="cityBars"></div>
+    <h3>By show</h3>
+    <div class="tabs" id="showTabs" role="group" aria-label="Pick a show"></div>
+    <div class="bars" id="showBars"></div>
+  </section>
+
+  <section>
+    <h2>Model comparison</h2>
+    <p class="small" id="cmpNote"></p>
+    <div class="scroll"><table id="cmpTable"></table></div>
+    <h3>Top-10 hit rate on the test window</h3>
+    <div class="bars" id="cmpBars"></div>
+  </section>
+
+  <section>
+    <h2>Backtest: predicted vs actual</h2>
+    <p class="small">For each concert in the test window the model was trained <b>only</b> on earlier concerts, then asked to predict. The number is where the song actually played sat in the model's ranking (out of ~86 songs). <span class="ok">Green</span> = in the top 10.</p>
+    <div class="scroll"><table id="btTable"></table></div>
+  </section>
+
+  <section class="grid2">
+    <div>
+      <h2>Recency effect (cooldown)</h2>
+      <p class="small">How much a song's odds are multiplied when it was last played N concerts ago, relative to a "fresh" song. 1.0 = no penalty.</p>
+      <div class="bars" id="coolBars"></div>
+    </div>
+    <div>
+      <h2>Posterior parameters</h2>
+      <div class="scroll"><table id="paramTable"></table></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>MCDA: songs not yet played on this tour</h2>
+    <p class="small" id="mcdaNote"></p>
+    <div class="scroll"><table id="mcdaTable"></table></div>
+  </section>
+
+  <section id="history">
+    <h2>Surprise song history</h2>
+    <p class="small">Every surprise song in the dataset, from the first show to the latest one.</p>
+    <div class="kpis" id="histKpis" style="margin-top:12px"></div>
+    <div class="grid2" style="margin-top:18px">
+      <div>
+        <h3>Most played</h3>
+        <div class="bars" id="mostBars"></div>
+      </div>
+      <div>
+        <h3>By album / era</h3>
+        <div class="bars" id="albumBars"></div>
+      </div>
+      <div>
+        <h3>Unique songs so far</h3>
+        <p class="small">Number of different songs used as a surprise song, by concert.</p>
+        <div id="debut"></div>
+      </div>
+      <div>
+        <h3>By city</h3>
+        <div class="bars" id="cityHistBars"></div>
+      </div>
+    </div>
+    <h3 style="margin-top:22px">Surprise song setlist</h3>
+    <div class="filters">
+      <input id="q" type="search" placeholder="Search song, album, city, notes…" aria-label="Search">
+      <select id="cityFilter" aria-label="Filter by city"><option value="">All cities</option></select>
+      <span class="small" id="histCount"></span>
+    </div>
+    <div class="scroll"><table id="histTable" class="hist"></table></div>
+  </section>
+
+  <section id="explain">
+    <h2>How this works, in plain English</h2>
+    <p class="small">The short version: I looked at every surprise song so far, gave each song a score for how likely it is to be picked next, tested that idea on past shows, then simulated the 7 remaining shows thousands of times.</p>
+    <ol class="steps">
+      <li><b>The data</b>
+        This site uses a surprise song dataset only: every surprise song from the first <span data-k="concerts">70</span> shows of the tour
+        (<span data-k="first">Seoul</span> → <span data-k="last">Kuala Lumpur</span>). For each song it has the city, date, album, whether they danced, and short notes.
+        It also uses two small lists: a fan poll (what % of fans voted for each song) and the songs that have <i>not</i> been played yet on this tour.</li>
+      <li><b>The basic idea: a lucky draw</b>
+        Each show, BTS picks 2 songs from a big pool. Think of it as a lucky draw where every song holds some tickets.
+        A song with a higher score holds more tickets. The first song is drawn from everything; the second is drawn from what is left.
+        (This is called a <i>Plackett–Luce</i> model.)</li>
+      <li><b>What gives a song more (or fewer) tickets</b>
+        <ul>
+          <li><b>Base appeal.</b> Songs they keep coming back to get a higher score. The model learns this from the data.</li>
+          <li><b>Cooldown.</b> A song they just played is much less likely to come back right away. The penalty fades over the next shows
+              (this is the <i>recency decay</i>). See the "Recency effect" chart above.</li>
+          <li><b>Soft cap.</b> Once a song has been played a few times, it gets gently pushed down. Not banned, just less likely.</li>
+          <li><b>Fan votes.</b> Songs that more fans voted for get a small boost.</li>
+          <li><b>Debuts.</b> About 4 in 10 surprise songs are songs played for the first time on this tour.
+              So every not-yet-played song shares one "debut" score, learned from how often debuts really happen.</li>
+          <li><b>Recent shows count more.</b> Older shows get less weight, in case their habits change over the tour (<i>dynamic weighting</i>).</li>
+        </ul></li>
+      <li><b>Adding 12 new songs (MCDA)</b>
+        Songs never played yet can still show up, so I added 12 of them. To pick the 12, every unplayed song got points on 5 things:
+        fan votes, whether it is a full-group song (sub-unit songs get fewer points), whether it fits a Singapore/Jakarta show (Japanese songs get fewer points),
+        whether its album has been used a lot or a little, and whether its album has been popular in recent shows.
+        The points are weighted and added up, and the top 12 join the draw. This is called <i>multi-criteria decision analysis</i>; the table above shows every song's points.</li>
+      <li><b>Being honest about uncertainty (the "Bayesian" part)</b>
+        With only ~140 picks, the model can't be sure about any song. So instead of one fixed score per song, it keeps a <i>range</i> of believable scores.
+        Then it plays out the 4 Singapore shows and 3 Jakarta shows 6,000 times, in order. The % on this page is how often a song came up in those runs.
+        Because it goes in order, a song "played" in Singapore gets its cooldown before Jakarta.</li>
+      <li><b>Testing it on the past (backtest)</b>
+        To check the model actually works, I pretended it was an earlier date: train only on the shows before, guess the next show, then compare with what really happened.
+        Settings (like how fast the cooldown fades) were chosen on shows <span data-k="tune">#21–42</span>, and the final scores come from shows <span data-k="test">#43–70</span>, which were never used to tune anything.
+        I compared <span data-k="nmodels">7</span> versions, from a pure random guess up to the full model; the winner is the one used for the forecast.</li>
+      <li><b>A mistake I caught and fixed</b>
+        <div class="callout">An early version looked much better (about 33% top-10 hits), but it was quietly cheating: the list of "never played" songs was made with knowledge of
+        the future, so in the backtest the model could tell which songs would stay unplayed. I fixed it by treating every song the same way until its first play.
+        The honest score is lower, about <span data-k="hit10">15%</span> top-10 hits versus <span data-k="hit10u">5%</span> for a random guess.</div></li>
+      <li><b>How to read the numbers</b>
+        Surprise songs are meant to be a surprise, so no model can call them exactly. A song at 12% is one of the favourites, but it is still more likely <i>not</i> to be played.
+        Use this page for fun odds, not as a leaked setlist. Also, the fan poll was taken recently, after many shows, so it may partly reflect songs fans already saw.</li>
+    </ol>
+    <details>
+      <summary>Technical details</summary>
+      <p style="margin-top:10px">Score of song <i>j</i> at show <i>t</i>: <code>u = θ<sub>j</sub>·1[played] + θ₀·1[not played yet] + β·MCDA<sub>j</sub> + γ·votes<sub>j</sub> − λ·exp(−Δ/τ) − κ·softplus(n − cap)</code>.
+      Picks follow a Plackett–Luce model with per-show likelihood weight 0.5<sup>age/half-life</sup>. Normal priors on all parameters; MAP by Newton's method (the log-posterior is concave), posterior by Laplace approximation, forecasts by Monte Carlo simulation of the upcoming shows in order. τ, cap and half-life are tuned on the tuning window by log-likelihood per pick.</p>
+    </details>
+  </section>
+
+  <footer id="foot"></footer>
+</main>
+<div id="tip" role="tooltip"></div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const pct = (x, d = 0) => (x * 100).toFixed(d) + "%";
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const tip = $("tip");
+document.addEventListener("mousemove", (e) => {
+  const t = e.target.closest("[data-tip]");
+  if (!t) { tip.style.opacity = 0; return; }
+  tip.innerHTML = t.dataset.tip;
+  tip.style.opacity = 1;
+  const x = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8);
+  tip.style.left = x + "px"; tip.style.top = (e.clientY + 14) + "px";
+});
+
+function bars(el, rows, { max, fmt = (v) => pct(v), label, tipOf }) {
+  const m = max ?? Math.max(...rows.map((r) => r.v), 1e-9);
+  el.innerHTML = rows.map((r) => `
+    <div class="lbl" title="${esc(r.name)}">${label ? label(r) : esc(r.name)}</div>
+    <div class="track" data-tip="${esc(tipOf ? tipOf(r) : r.name + ": " + fmt(r.v))}" aria-label="${esc(r.name)} ${fmt(r.v)}">
+      <div class="bar" style="width:${Math.max(0.5, (r.v / m) * 100)}%"></div></div>
+    <div class="val">${fmt(r.v)}</div>`).join("");
+}
+
+function tabs(el, items, onPick) {
+  el.innerHTML = items.map((it, i) => `<button aria-pressed="${i === 0}">${esc(it)}</button>`).join("");
+  el.querySelectorAll("button").forEach((b, i) => b.onclick = () => {
+    el.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x === b));
+    onPick(i);
+  });
+  onPick(0);
+}
+
+const songLabel = (r) => `${esc(r.song)}${r.is_new ? '<span class="badge">NEW</span>' : ""}<small>${esc(r.album)}</small>`;
+const songTip = (r) => `<b>${esc(r.song)}</b> · ${esc(r.album)}<br>Chance: ${pct(r.prob, 1)}<br>` +
+  (r.is_new ? "Not played on this tour yet" : `Played ${r.times_played}× · last: ${esc(r.last_played)}`);
+
+fetch("results.json").then((r) => r.json()).then((d) => {
+  const S = d.summary;
+  $("lede").textContent = `Trained on ${S.concerts} concerts (${S.first} – ${S.last}): ${S.picks} surprise songs, ${S.unique_songs} different songs, plus ${S.candidates} new candidates. Main model: ${S.best_model}.`;
+
+  const best = d.comparison.find((c) => c.model === S.best_model);
+  const uni = d.comparison.find((c) => c.model === "Uniform random");
+  const K = { concerts: S.concerts, first: S.first, last: S.last, nmodels: d.comparison.length,
+    tune: `#${S.tune_window[0]}–${S.tune_window[1]}`, test: `#${S.test_window[0]}–${S.test_window[1]}`,
+    hit10: pct(best.hit10), hit10u: pct(uni.hit10) };
+  document.querySelectorAll("[data-k]").forEach((el) => { el.textContent = K[el.dataset.k]; });
+  $("chipModels").textContent = `Model Comparison · ${d.comparison.length} models`;
+  $("kpis").innerHTML = [
+    [S.concerts, "concerts in the data"],
+    [S.unique_songs, "different songs played"],
+    [pct(best.hit10), "top-10 hit rate (backtest)"],
+    [(best.hit10 / Math.max(uni.hit10, 1e-9)).toFixed(1) + "×", "better than a random guess"],
+  ].map(([b, s]) => `<div class="kpi"><b>${b}</b><span>${s}</span></div>`).join("");
+
+  // cities
+  tabs($("cityTabs"), d.cities.map((c) => `${c.city} (${c.n_shows} shows)`), (i) => {
+    const c = d.cities[i];
+    $("cityNote").innerHTML = `Chance of <b>at least one NEW song</b> (a tour debut) across the ${c.n_shows} ${esc(c.city)} shows: <b>${pct(c.p_at_least_one_new)}</b>.`;
+    bars($("cityBars"), c.top.slice(0, 20).map((r) => ({ ...r, name: r.song, v: r.prob })),
+      { max: c.top[0].prob, fmt: (v) => pct(v, 1), label: songLabel, tipOf: songTip });
+  });
+  tabs($("showTabs"), d.shows.map((s) => s.label), (i) => {
+    const s = d.shows[i];
+    bars($("showBars"), s.top.slice(0, 12).map((r) => ({ ...r, name: r.song, v: r.prob })),
+      { max: s.top[0].prob, fmt: (v) => pct(v, 1), label: songLabel, tipOf: songTip });
+  });
+
+  // comparison
+  $("cmpNote").innerHTML = `Rolling-origin backtest. Tuned on concerts #${S.tune_window[0]}–${S.tune_window[1]}, tested on #${S.test_window[0]}–${S.test_window[1]}. ` +
+    `<b>log-lik/pick</b>: higher is better (the main score). <b>hit@k</b>: share of the songs actually played that were in the model's top k.`;
+  const f = (v) => v == null ? "–" : v;
+  $("cmpTable").innerHTML = `<tr><th>Model</th><th class="num">log-lik/pick</th><th class="num">hit@5</th><th class="num">hit@10</th><th class="num">≥1 song in top 10</th><th class="num">mean rank</th><th class="num">τ</th><th class="num">cap</th><th class="num">half-life</th></tr>` +
+    d.comparison.map((c) => `<tr class="${c.model === S.best_model ? "best" : ""}"><td>${esc(c.model)}${c.model === S.best_model ? " ★" : ""}</td>
+      <td class="num">${c.logp.toFixed(3)}</td><td class="num">${pct(c.hit5)}</td><td class="num">${pct(c.hit10)}</td>
+      <td class="num">${pct(c.any10)}</td><td class="num">${c.mean_rank.toFixed(1)}</td>
+      <td class="num">${f(c.tau)}</td><td class="num">${f(c.cap)}</td><td class="num">${f(c.half_life)}</td></tr>`).join("");
+  bars($("cmpBars"), d.comparison.map((c) => ({ name: c.model, v: c.hit10 })), { max: 1 });
+
+  // backtest table
+  $("btTable").innerHTML = `<tr><th>#</th><th>Concert</th><th>Song played → model rank</th><th class="num">hit@10</th></tr>` +
+    d.backtest_series.map((b) => `<tr><td>${b.concert}</td><td>${esc(b.city)}<br><span class="small">${esc(b.date)}</span></td>
+      <td>${b.actual.map((s, i) => `${esc(s)} <span class="${b.ranks[i] <= 10 ? "ok" : "miss"}">#${b.ranks[i]}</span>`).join("<br>")}</td>
+      <td class="num">${pct(b.hit10)}</td></tr>`).join("");
+
+  // cooldown & params
+  bars($("coolBars"), d.cooldown.map((c) => ({ name: `${c.concerts_since} concerts ago`, v: c.multiplier })),
+    { max: 1, fmt: (v) => v.toFixed(2) + "×" });
+  const P = d.params;
+  const row = (n, k, desc) => P[k] ? `<tr><td>${n}</td><td class="num">${P[k].mean}</td><td class="num">[${P[k].ci90.join(", ")}]</td><td class="small">${desc}</td></tr>` : "";
+  $("paramTable").innerHTML = `<tr><th>Param</th><th class="num">mean</th><th class="num">90% CI</th><th></th></tr>` +
+    row("λ", "lam", "recency penalty strength") + row("κ", "kap", "soft-cap strength") +
+    row("γ", "gam", "fan-vote effect") +
+    row("θ₀", "theta0", "level of a not-yet-played song") + row("β", "beta", "MCDA score effect") +
+    `<tr><td>τ</td><td class="num">${f(P.tau)}</td><td></td><td class="small">decay time scale (concerts)</td></tr>` +
+    `<tr><td>cap</td><td class="num">${f(P.cap)}</td><td></td><td class="small">soft limit on plays</td></tr>` +
+    `<tr><td>half-life</td><td class="num">${f(P.half_life)}</td><td></td><td class="small">weight on older concerts (– = none)</td></tr>`;
+
+  // MCDA
+  const crit = Object.keys(d.mcda.weights);
+  $("mcdaNote").innerHTML = `Candidates are all songs not yet played on this tour. Each criterion is min–max scaled, then weighted (${crit.map((k) => `${k} ${pct(d.mcda.weights[k])}`).join(", ")}). ` +
+    `fan_votes = % of fans who voted for the song, group_fit = OT7 5 · rap/vocal line 4 · sub-unit 2, venue_fit = Japanese songs 1, album_gap = album rarely used so far, album_momentum = album plays in the last 12 concerts. ` +
+    `<b>Stability</b> = how often a song stays in the top 12 when the weights are jittered (2,000 draws).`;
+  $("mcdaTable").innerHTML = `<tr><th class="num">#</th><th>Song</th>${crit.map((k) => `<th class="num">${esc(k)}</th>`).join("")}<th class="num">Score</th><th class="num">Stability</th></tr>` +
+    d.mcda.rows.map((r) => `<tr class="${r.selected ? "best" : ""}"><td class="num">${r.rank}</td><td>${esc(r.song)}${r.selected ? '<span class="badge">TOP 12</span>' : ""}<br><span class="small">${esc(r.album)}</span></td>
+      ${crit.map((k) => `<td class="num">${r.criteria[k]}</td>`).join("")}<td class="num">${r.score.toFixed(3)}</td><td class="num">${pct(r.top_n_stability)}</td></tr>`).join("");
+
+  // history
+  bars($("mostBars"), d.history.most_played.slice(0, 12).map((r) => ({ name: r.song, v: r.n, album: r.album })),
+    { fmt: (v) => v + "×", label: (r) => `${esc(r.name)}<small>${esc(r.album)}</small>` });
+  debutChart($("debut"), d.history.debut_curve, d.history.concerts);
+  renderHistory(d.history);
+
+  $("foot").innerHTML = `Surprise song dataset, ${S.concerts} shows up to ${esc(S.last)}. Fan-made forecast for fun, not affiliated with BTS, BIGHIT MUSIC or HYBE. Updated ${esc(d.generated)}.`;
+}).catch((e) => { $("lede").textContent = "Could not load results.json: " + e; });
+
+function renderHistory(h) {
+  const rows = h.concerts.flatMap((c) => c.rows.map((r) => ({ ...r, city: c.city, date: c.date, n: c.n })));
+  const debuts = rows.filter((r) => r.debut).length;
+  const D = h.dance, known = D.dance + D.no_dance;
+  $("histKpis").innerHTML = [
+    [rows.length, "surprise songs"],
+    [h.concerts.length, "concerts"],
+    [pct(debuts / rows.length), "tour debuts"],
+    [known ? pct(D.dance / known) : "–", "with choreo"],
+  ].map(([b, s]) => `<div class="kpi"><b>${b}</b><span>${s}</span></div>`).join("");
+
+  bars($("albumBars"), h.albums.slice(0, 14).map((a) => ({ name: a.album, v: a.n })), { fmt: (v) => v + "×" });
+  const cities = [...h.cities].sort((a, b) => b.n - a.n);
+  bars($("cityHistBars"), cities.slice(0, 14).map((c) => ({ name: c.city, v: c.n })), { fmt: (v) => v + " songs" });
+
+  const sel = $("cityFilter");
+  [...new Set(h.concerts.map((c) => c.city))].forEach((c) => sel.insertAdjacentHTML("beforeend", `<option>${esc(c)}</option>`));
+  const fmtDate = (s) => new Date(s + "T00:00:00").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short", year: "numeric" });
+
+  function draw() {
+    const q = $("q").value.trim().toLowerCase(), cf = sel.value;
+    const vis = rows.filter((r) => (!cf || r.city === cf) &&
+      (!q || [r.song, r.album, r.city, r.note].some((x) => (x || "").toLowerCase().includes(q))));
+    // merge City/Date cells per show
+    const span = {};
+    vis.forEach((r) => { span[r.n] = (span[r.n] || 0) + 1; });
+    const done = new Set();
+    $("histTable").innerHTML = `<tr><th>#</th><th>City</th><th>Date</th><th>Song</th><th>Album</th><th>Dance?</th><th>Notes</th></tr>` +
+      vis.map((r) => {
+        const first = !done.has(r.n); done.add(r.n);
+        const g = first ? `<td class="grp" rowspan="${span[r.n]}">${r.n}</td><td class="grp" rowspan="${span[r.n]}">${esc(r.city)}</td><td class="grp" rowspan="${span[r.n]}">${fmtDate(r.date)}</td>` : "";
+        return `<tr class="${first ? "first" : ""}">${g}<td>${esc(r.song)}${r.debut ? '<span class="badge debut">DEBUT</span>' : ""}</td>
+          <td>${esc(r.album)}</td><td>${r.dance === true ? "✓" : r.dance === false ? "–" : ""}</td><td class="small">${esc(r.note)}</td></tr>`;
+      }).join("");
+    $("histCount").textContent = `${vis.length} of ${rows.length} songs`;
+  }
+  $("q").addEventListener("input", draw);
+  sel.addEventListener("change", draw);
+  draw();
+}
+
+function debutChart(el, ys, concerts) {
+  const W = 420, H = 200, L = 34, R = 10, T = 10, B = 26;
+  const n = ys.length, maxY = Math.max(...ys);
+  const x = (i) => L + (i / Math.max(n - 1, 1)) * (W - L - R);
+  const y = (v) => T + (1 - v / maxY) * (H - T - B);
+  const ticks = [0, Math.round(maxY / 2), maxY];
+  const path = ys.map((v, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join("");
+  el.innerHTML = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Unique songs so far, by concert">
+    ${ticks.map((t) => `<line x1="${L}" x2="${W - R}" y1="${y(t)}" y2="${y(t)}" stroke="var(--grid)"/><text x="${L - 6}" y="${y(t) + 4}" text-anchor="end">${t}</text>`).join("")}
+    <text x="${L}" y="${H - 6}">#1</text><text x="${W - R}" y="${H - 6}" text-anchor="end">#${n}</text>
+    <path d="${path}" fill="none" stroke="var(--series-1)" stroke-width="2"/>
+    <line id="xh" y1="${T}" y2="${H - B}" stroke="var(--text-tertiary)" stroke-dasharray="3 3" opacity="0"/>
+    <circle id="xd" r="4.5" fill="var(--series-1)" stroke="var(--surface-1)" stroke-width="2" opacity="0"/>
+    <rect x="${L}" y="${T}" width="${W - L - R}" height="${H - T - B}" fill="transparent" id="hit"/></svg>`;
+  const svg = el.querySelector("svg"), hit = el.querySelector("#hit"), xh = el.querySelector("#xh"), xd = el.querySelector("#xd");
+  hit.addEventListener("mousemove", (e) => {
+    const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY;
+    const q = p.matrixTransform(svg.getScreenCTM().inverse());
+    const i = Math.max(0, Math.min(n - 1, Math.round(((q.x - L) / (W - L - R)) * (n - 1))));
+    xh.setAttribute("x1", x(i)); xh.setAttribute("x2", x(i)); xh.setAttribute("opacity", 1);
+    xd.setAttribute("cx", x(i)); xd.setAttribute("cy", y(ys[i])); xd.setAttribute("opacity", 1);
+    const c = concerts[i];
+    hit.dataset.tip = `<b>Concert #${i + 1}</b> · ${esc(c.city)} ${esc(c.date)}<br>${ys[i]} different songs<br>${c.songs.map(esc).join(", ")}`;
+  });
+  hit.addEventListener("mouseleave", () => { xh.setAttribute("opacity", 0); xd.setAttribute("opacity", 0); });
+}
+</script>
+</body>
+</html>

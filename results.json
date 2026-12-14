@@ -1,0 +1,5881 @@
+{
+ "generated": "2026-12-15T00:07",
+ "summary": {
+  "concerts": 70,
+  "picks": 144,
+  "unique_songs": 74,
+  "candidates": 12,
+  "first": "Seoul, South Korea 09 Apr 2026",
+  "last": "Kuala Lumpur, Malaysia 13 Dec 2026",
+  "best_model": "Full + fan votes",
+  "runtime_s": 24.7,
+  "tune_window": [
+   22,
+   42
+  ],
+  "test_window": [
+   43,
+   70
+  ]
+ },
+ "comparison": [
+  {
+   "logp": -4.448288770687047,
+   "hit5": 0.03571428571428571,
+   "hit10": 0.05357142857142857,
+   "any10": 0.10714285714285714,
+   "mean_rank": 47.81547619047619,
+   "model": "Uniform random",
+   "tau": null,
+   "cap": null,
+   "half_life": null,
+   "tune_logp": null
+  },
+  {
+   "logp": -4.784455804872152,
+   "hit5": 0.011904761904761904,
+   "hit10": 0.047619047619047616,
+   "any10": 0.10714285714285714,
+   "mean_rank": 48.0,
+   "model": "Frequency (historical)",
+   "tau": null,
+   "cap": null,
+   "half_life": null,
+   "tune_logp": null
+  },
+  {
+   "logp": -4.611184399913705,
+   "hit5": 0.0,
+   "hit10": 0.017857142857142856,
+   "any10": 0.03571428571428571,
+   "mean_rank": 50.44047619047619,
+   "model": "PL static",
+   "tau": null,
+   "cap": null,
+   "half_life": null,
+   "tune_logp": -4.680264276658893
+  },
+  {
+   "logp": -4.5985977544127286,
+   "hit5": 0.017857142857142856,
+   "hit10": 0.08333333333333333,
+   "any10": 0.17857142857142858,
+   "mean_rank": 40.636904761904766,
+   "model": "PL + recency",
+   "tau": 16,
+   "cap": null,
+   "half_life": null,
+   "tune_logp": -4.380865714998948
+  },
+  {
+   "logp": -4.548099323321269,
+   "hit5": 0.03571428571428571,
+   "hit10": 0.10119047619047619,
+   "any10": 0.21428571428571427,
+   "mean_rank": 40.00595238095237,
+   "model": "PL + recency + soft-cap",
+   "tau": 16,
+   "cap": 3,
+   "half_life": null,
+   "tune_logp": -4.346304475428557
+  },
+  {
+   "logp": -4.5240115514644765,
+   "hit5": 0.05357142857142857,
+   "hit10": 0.08928571428571429,
+   "any10": 0.17857142857142858,
+   "mean_rank": 40.84523809523809,
+   "model": "Full (dynamic weighted)",
+   "tau": 16,
+   "cap": 3,
+   "half_life": 40,
+   "tune_logp": -4.379566412082672
+  },
+  {
+   "logp": -4.470537531107761,
+   "hit5": 0.08333333333333334,
+   "hit10": 0.15476190476190474,
+   "any10": 0.32142857142857145,
+   "mean_rank": 38.708333333333336,
+   "model": "Full + fan votes",
+   "tau": 16,
+   "cap": 3,
+   "half_life": 10,
+   "tune_logp": -4.282237676789169
+  }
+ ],
+ "tuning": [
+  {
+   "model": "PL static",
+   "tau": 8.0,
+   "cap": 3.0,
+   "half_life": null,
+   "tune_logp": -4.6803
+  },
+  {
+   "model": "PL + recency",
+   "tau": 2,
+   "cap": 3.0,
+   "half_life": null,
+   "tune_logp": -4.6268
+  },
+  {
+   "model": "PL + recency",
+   "tau": 4,
+   "cap": 3.0,
+   "half_life": null,
+   "tune_logp": -4.5496
+  },
+  {
+   "model": "PL + recency",
+   "tau": 8,
+   "cap": 3.0,
+   "half_life": null,
+   "tune_logp": -4.4374
+  },
+  {
+   "model": "PL + recency",
+   "tau": 16,
+   "cap": 3.0,
+   "half_life": null,
+   "tune_logp": -4.3809
+  },
+  {
+   "model": "PL + recency",
+   "tau": 32,
+   "cap": 3.0,
+   "half_life": null,
+   "tune_logp": -4.4066
+  },
+  {
+   "model": "PL + recency + soft-cap",
+   "tau": 2,
+   "cap": 1,
+   "half_life": null,
+   "tune_logp": -4.5365
+  },
+  {
+   "model": "PL + recency + soft-cap",
+   "tau": 2,
+   "cap": 2,
+   "half_life": null,
+   "tune_logp": -4.5593
+  },
+  {
+   "model": "PL + recency + soft-cap",
+   "tau": 2,
+   "cap": 3,
+   "half_life": null,
+   "tune_logp": -4.6131
+  },
+  {
+   "model": "PL + recency + soft-cap",
+   "tau": 2,
+   "cap": 4,
+   "half_life": null,
+   "tune_logp": -4.6207
+  },
+  {
+   "model": "PL + recency + soft-cap",
+   "tau": 2,
+   "cap": 6,
+   "half_life": null,
+   "tune_logp": -4.6342
+  },
+  {
+   "model": "PL + recency + soft-cap",
+   "tau": 4,
+   "cap": 1,
+   "half_life": null,
+   "tune_logp": -4.5013
+  },
+  {
+   "model": "PL + recency + soft-cap",
+   "tau": 4,
+   "cap": 2,
+   "half_life": null,
+   "tune_logp": -4.5136
+  },
+  {
+   "model": "PL + recency + soft-cap",
+   "tau": 4,
+   "cap": 3,
+   "half_life": null,
+   "tune_logp": -4.5518
+  },
+  {
+   "model": "PL + recency + soft-cap",
+   "tau": 4,
+   "cap": 4,
+   "half_life": null,
+   "tune_logp": -4.5439
+  },
+  {
+   "model": "PL + recency + soft-cap",
+   "tau": 4,
+   "cap": 6,
+   "half_life": null,
+   "tune_logp": -4.5408
+  },
+  {
+   "model": "PL + recency + soft-cap",
+   "tau": 8,
+   "cap": 1,
+   "half_life": null,
+   "tune_logp": -4.3935
+  },
+  {
+   "model": "PL + recency + soft-cap",
+   "tau": 8,
+   "cap": 2,
+   "half_life": null,
+   "tune_logp": -4.4025
+  },
+  {
+   "model": "PL + recency + soft-cap",
+   "tau": 8,
+   "cap": 3,
+   "half_life": null,
+   "tune_logp": -4.4385
+  },
+  {
+   "model": "PL + recency + soft-cap",
+   "tau": 8,
+   "cap": 4,
+   "half_life": null,
+   "tune_logp": -4.4458
+  },
+  {
+   "model": "PL + recency + soft-cap",
+   "tau": 8,
+   "cap": 6,
+   "half_life": null,
+   "tune_logp": -4.4483
+  },
+  {
+   "model": "PL + recency + soft-cap",
+   "tau": 16,
+   "cap": 1,
+   "half_life": null,
+   "tune_logp": -4.3521
+  },
+  {
+   "model": "PL + recency + soft-cap",
+   "tau": 16,
+   "cap": 2,
+   "half_life": null,
+   "tune_logp": -4.3692
+  },
+  {
+   "model": "PL + recency + soft-cap",
+   "tau": 16,
+   "cap": 3,
+   "half_life": null,
+   "tune_logp": -4.3463
+  },
+  {
+   "model": "PL + recency + soft-cap",
+   "tau": 16,
+   "cap": 4,
+   "half_life": null,
+   "tune_logp": -4.4066
+  },
+  {
+   "model": "PL + recency + soft-cap",
+   "tau": 16,
+   "cap": 6,
+   "half_life": null,
+   "tune_logp": -4.3941
+  },
+  {
+   "model": "PL + recency + soft-cap",
+   "tau": 32,
+   "cap": 1,
+   "half_life": null,
+   "tune_logp": -4.3671
+  },
+  {
+   "model": "PL + recency + soft-cap",
+   "tau": 32,
+   "cap": 2,
+   "half_life": null,
+   "tune_logp": -4.3729
+  },
+  {
+   "model": "PL + recency + soft-cap",
+   "tau": 32,
+   "cap": 3,
+   "half_life": null,
+   "tune_logp": -4.4107
+  },
+  {
+   "model": "PL + recency + soft-cap",
+   "tau": 32,
+   "cap": 4,
+   "half_life": null,
+   "tune_logp": -4.3804
+  },
+  {
+   "model": "PL + recency + soft-cap",
+   "tau": 32,
+   "cap": 6,
+   "half_life": null,
+   "tune_logp": -4.4079
+  },
+  {
+   "model": "Full (dynamic weighted)",
+   "tau": 16,
+   "cap": 3,
+   "half_life": null,
+   "tune_logp": -4.3867
+  },
+  {
+   "model": "Full (dynamic weighted)",
+   "tau": 16,
+   "cap": 3,
+   "half_life": 40,
+   "tune_logp": -4.3796
+  },
+  {
+   "model": "Full (dynamic weighted)",
+   "tau": 16,
+   "cap": 3,
+   "half_life": 20,
+   "tune_logp": -4.4026
+  },
+  {
+   "model": "Full (dynamic weighted)",
+   "tau": 16,
+   "cap": 3,
+   "half_life": 10,
+   "tune_logp": -4.3819
+  },
+  {
+   "model": "Full + fan votes",
+   "tau": 16,
+   "cap": 3,
+   "half_life": null,
+   "tune_logp": -4.3114
+  },
+  {
+   "model": "Full + fan votes",
+   "tau": 16,
+   "cap": 3,
+   "half_life": 40,
+   "tune_logp": -4.298
+  },
+  {
+   "model": "Full + fan votes",
+   "tau": 16,
+   "cap": 3,
+   "half_life": 20,
+   "tune_logp": -4.3008
+  },
+  {
+   "model": "Full + fan votes",
+   "tau": 16,
+   "cap": 3,
+   "half_life": 10,
+   "tune_logp": -4.2822
+  }
+ ],
+ "backtest_series": [
+  {
+   "concert": 43,
+   "city": "Chicago, IL",
+   "date": "27 Aug",
+   "actual": [
+    "Tomorrow",
+    "Hip Hop Phile"
+   ],
+   "logp": -4.895258420276985,
+   "hit5": 0.0,
+   "hit10": 0.0,
+   "any10": 0.0,
+   "mean_rank": 54.0,
+   "ranks": [
+    27,
+    81
+   ]
+  },
+  {
+   "concert": 44,
+   "city": "Chicago, IL",
+   "date": "28 Aug",
+   "actual": [
+    "134340",
+    "Mikrokosmos"
+   ],
+   "logp": -4.4432028170735265,
+   "hit5": 0.0,
+   "hit10": 0.0,
+   "any10": 0.0,
+   "mean_rank": 32.5,
+   "ranks": [
+    50,
+    15
+   ]
+  },
+  {
+   "concert": 45,
+   "city": "Los Angeles, CA",
+   "date": "01 Sep",
+   "actual": [
+    "Boy In Luv",
+    "Magic Shop"
+   ],
+   "logp": -4.427090125916667,
+   "hit5": 0.0,
+   "hit10": 0.5,
+   "any10": 1.0,
+   "mean_rank": 27.5,
+   "ranks": [
+    49,
+    6
+   ]
+  },
+  {
+   "concert": 46,
+   "city": "Los Angeles, CA",
+   "date": "02 Sep",
+   "actual": [
+    "Love Maze",
+    "Silver Spoon (Baepsae)"
+   ],
+   "logp": -4.2681367643756065,
+   "hit5": 0.0,
+   "hit10": 0.5,
+   "any10": 1.0,
+   "mean_rank": 23.5,
+   "ranks": [
+    40,
+    7
+   ]
+  },
+  {
+   "concert": 47,
+   "city": "Los Angeles, CA",
+   "date": "05 Sep",
+   "actual": [
+    "HOME",
+    "Pied Piper"
+   ],
+   "logp": -3.946905202129819,
+   "hit5": 0.5,
+   "hit10": 0.5,
+   "any10": 1.0,
+   "mean_rank": 13.0,
+   "ranks": [
+    22,
+    4
+   ]
+  },
+  {
+   "concert": 48,
+   "city": "Los Angeles, CA",
+   "date": "06 Sep",
+   "actual": [
+    "Whalien 52",
+    "Spring Day"
+   ],
+   "logp": -4.472169985998437,
+   "hit5": 0.5,
+   "hit10": 0.5,
+   "any10": 1.0,
+   "mean_rank": 36.5,
+   "ranks": [
+    72,
+    1
+   ]
+  },
+  {
+   "concert": 49,
+   "city": "Bogota, Colombia",
+   "date": "02 Oct",
+   "actual": [
+    "I'm Fine",
+    "So What"
+   ],
+   "logp": -4.232712108822119,
+   "hit5": 0.0,
+   "hit10": 0.0,
+   "any10": 0.0,
+   "mean_rank": 31.0,
+   "ranks": [
+    42,
+    20
+   ]
+  },
+  {
+   "concert": 50,
+   "city": "Bogota, Colombia",
+   "date": "03 Oct",
+   "actual": [
+    "We Are Bulletproof pt. 2",
+    "Mikrokosmos"
+   ],
+   "logp": -4.446903913995169,
+   "hit5": 0.0,
+   "hit10": 0.0,
+   "any10": 0.0,
+   "mean_rank": 32.5,
+   "ranks": [
+    25,
+    40
+   ]
+  },
+  {
+   "concert": 51,
+   "city": "Lima, Peru",
+   "date": "07 Oct",
+   "actual": [
+    "HOME",
+    "Wings"
+   ],
+   "logp": -4.587110662112821,
+   "hit5": 0.0,
+   "hit10": 0.0,
+   "any10": 0.0,
+   "mean_rank": 42.0,
+   "ranks": [
+    61,
+    23
+   ]
+  },
+  {
+   "concert": 52,
+   "city": "Lima, Peru",
+   "date": "09 Oct",
+   "actual": [
+    "Paldogangsan",
+    "We are Bulletproof: The Eternal"
+   ],
+   "logp": -4.59603491710452,
+   "hit5": 0.0,
+   "hit10": 0.0,
+   "any10": 0.0,
+   "mean_rank": 54.0,
+   "ranks": [
+    71,
+    37
+   ]
+  },
+  {
+   "concert": 53,
+   "city": "Lima, Peru",
+   "date": "10 Oct",
+   "actual": [
+    "House of cards",
+    "UGH!"
+   ],
+   "logp": -4.438029567570892,
+   "hit5": 0.0,
+   "hit10": 0.0,
+   "any10": 0.0,
+   "mean_rank": 44.0,
+   "ranks": [
+    22,
+    66
+   ]
+  },
+  {
+   "concert": 54,
+   "city": "Santiago, Chile",
+   "date": "14 Oct",
+   "actual": [
+    "RUN",
+    "Save Me"
+   ],
+   "logp": -4.000330990538417,
+   "hit5": 0.0,
+   "hit10": 0.5,
+   "any10": 1.0,
+   "mean_rank": 11.5,
+   "ranks": [
+    16,
+    7
+   ]
+  },
+  {
+   "concert": 55,
+   "city": "Santiago, Chile",
+   "date": "16 Oct",
+   "actual": [
+    "Telepathy",
+    "Heartbeat"
+   ],
+   "logp": -4.768880480414929,
+   "hit5": 0.0,
+   "hit10": 0.0,
+   "any10": 0.0,
+   "mean_rank": 55.0,
+   "ranks": [
+    52,
+    58
+   ]
+  },
+  {
+   "concert": 56,
+   "city": "Santiago, Chile",
+   "date": "17 Oct",
+   "actual": [
+    "Jump",
+    "Spine Breaker"
+   ],
+   "logp": -4.1133183146339745,
+   "hit5": 0.0,
+   "hit10": 0.0,
+   "any10": 0.0,
+   "mean_rank": 24.5,
+   "ranks": [
+    26,
+    23
+   ]
+  },
+  {
+   "concert": 57,
+   "city": "Buenos Aires, Argentina",
+   "date": "21 Oct",
+   "actual": [
+    "Hold me tight",
+    "Dionysus"
+   ],
+   "logp": -4.682980063183184,
+   "hit5": 0.0,
+   "hit10": 0.0,
+   "any10": 0.0,
+   "mean_rank": 47.5,
+   "ranks": [
+    77,
+    18
+   ]
+  },
+  {
+   "concert": 58,
+   "city": "Buenos Aires, Argentina",
+   "date": "23 Oct",
+   "actual": [
+    "Attack On Bangtan",
+    "Epilogue: Young Forever"
+   ],
+   "logp": -3.856607439850001,
+   "hit5": 0.5,
+   "hit10": 0.5,
+   "any10": 1.0,
+   "mean_rank": 10.5,
+   "ranks": [
+    18,
+    3
+   ]
+  },
+  {
+   "concert": 59,
+   "city": "Buenos Aires, Argentina",
+   "date": "24 Oct",
+   "actual": [
+    "Lost",
+    "BTS Cypher 4"
+   ],
+   "logp": -5.210550333016183,
+   "hit5": 0.0,
+   "hit10": 0.0,
+   "any10": 0.0,
+   "mean_rank": 76.5,
+   "ranks": [
+    85,
+    68
+   ]
+  },
+  {
+   "concert": 60,
+   "city": "Sao Paulo, Brazil",
+   "date": "28 Oct",
+   "actual": [
+    "Black Swan",
+    "Silver Spoon (Baepsae)"
+   ],
+   "logp": -3.9867376920795787,
+   "hit5": 0.5,
+   "hit10": 0.5,
+   "any10": 1.0,
+   "mean_rank": 12.5,
+   "ranks": [
+    3,
+    22
+   ]
+  },
+  {
+   "concert": 61,
+   "city": "Sao Paulo, Brazil",
+   "date": "30 Oct",
+   "actual": [
+    "Airplane pt. 2",
+    "I Need U"
+   ],
+   "logp": -4.027279065834759,
+   "hit5": 0.0,
+   "hit10": 0.5,
+   "any10": 1.0,
+   "mean_rank": 11.0,
+   "ranks": [
+    12,
+    10
+   ]
+  },
+  {
+   "concert": 62,
+   "city": "Sao Paulo, Brazil",
+   "date": "31 Oct",
+   "actual": [
+    "DDAENG",
+    "BTS Cypher pt. 3: Killer"
+   ],
+   "logp": -4.592519993243858,
+   "hit5": 0.0,
+   "hit10": 0.0,
+   "any10": 0.0,
+   "mean_rank": 42.5,
+   "ranks": [
+    19,
+    66
+   ]
+  },
+  {
+   "concert": 63,
+   "city": "Kaohsiung, Taiwan",
+   "date": "19 Nov",
+   "actual": [
+    "DNA",
+    "Answer: Love Myself"
+   ],
+   "logp": -4.285536701742139,
+   "hit5": 0.0,
+   "hit10": 0.0,
+   "any10": 0.0,
+   "mean_rank": 39.5,
+   "ranks": [
+    35,
+    44
+   ]
+  },
+  {
+   "concert": 64,
+   "city": "Kaohsiung, Taiwan",
+   "date": "21 Nov",
+   "actual": [
+    "Sea (Hidden track)",
+    "Boy In Luv"
+   ],
+   "logp": -4.4927140376588195,
+   "hit5": 0.0,
+   "hit10": 0.0,
+   "any10": 0.0,
+   "mean_rank": 42.5,
+   "ranks": [
+    69,
+    16
+   ]
+  },
+  {
+   "concert": 65,
+   "city": "Kaohsiung, Taiwan",
+   "date": "22 Nov",
+   "actual": [
+    "Embarrassed",
+    "Boy With Luv"
+   ],
+   "logp": -4.840872717156833,
+   "hit5": 0.0,
+   "hit10": 0.0,
+   "any10": 0.0,
+   "mean_rank": 52.5,
+   "ranks": [
+    70,
+    35
+   ]
+  },
+  {
+   "concert": 66,
+   "city": "Bangkok, Thailand",
+   "date": "03 Dec",
+   "actual": [
+    "Love is not over",
+    "Boyz With Fun"
+   ],
+   "logp": -4.743328154902412,
+   "hit5": 0.0,
+   "hit10": 0.0,
+   "any10": 0.0,
+   "mean_rank": 53.0,
+   "ranks": [
+    69,
+    37
+   ]
+  },
+  {
+   "concert": 67,
+   "city": "Bangkok, Thailand",
+   "date": "05 Dec",
+   "actual": [
+    "Pied Piper",
+    "Whalien 52",
+    "Anpanman"
+   ],
+   "logp": -4.3460849518329345,
+   "hit5": 0.3333333333333333,
+   "hit10": 0.3333333333333333,
+   "any10": 1.0,
+   "mean_rank": 27.333333333333332,
+   "ranks": [
+    4,
+    66,
+    12
+   ]
+  },
+  {
+   "concert": 68,
+   "city": "Bangkok, Thailand",
+   "date": "06 Dec",
+   "actual": [
+    "24/7=Heaven",
+    "So What"
+   ],
+   "logp": -4.633771442006552,
+   "hit5": 0.0,
+   "hit10": 0.0,
+   "any10": 0.0,
+   "mean_rank": 52.0,
+   "ranks": [
+    74,
+    30
+   ]
+  },
+  {
+   "concert": 69,
+   "city": "Kuala Lumpur, Malaysia",
+   "date": "12 Dec",
+   "actual": [
+    "Look Here",
+    "Attack On Bangtan"
+   ],
+   "logp": -4.796101196380146,
+   "hit5": 0.0,
+   "hit10": 0.0,
+   "any10": 0.0,
+   "mean_rank": 65.5,
+   "ranks": [
+    65,
+    66
+   ]
+  },
+  {
+   "concert": 70,
+   "city": "Kuala Lumpur, Malaysia",
+   "date": "13 Dec",
+   "actual": [
+    "Path (hidden track)",
+    "I Need U"
+   ],
+   "logp": -5.043882811166032,
+   "hit5": 0.0,
+   "hit10": 0.0,
+   "any10": 0.0,
+   "mean_rank": 69.5,
+   "ranks": [
+    68,
+    71
+   ]
+  }
+ ],
+ "params": {
+  "lam": {
+   "mean": 2.711,
+   "ci90": [
+    0.884,
+    4.61
+   ]
+  },
+  "kap": {
+   "mean": 0.649,
+   "ci90": [
+    -1.278,
+    2.539
+   ]
+  },
+  "theta0": {
+   "mean": -0.163,
+   "ci90": [
+    -1.114,
+    0.783
+   ]
+  },
+  "beta": {
+   "mean": -0.051,
+   "ci90": [
+    -0.658,
+    0.563
+   ]
+  },
+  "gam": {
+   "mean": 0.16,
+   "ci90": [
+    -0.253,
+    0.571
+   ]
+  },
+  "tau": 16,
+  "cap": 3,
+  "half_life": 10
+ },
+ "cooldown": [
+  {
+   "concerts_since": 1,
+   "multiplier": 0.078
+  },
+  {
+   "concerts_since": 2,
+   "multiplier": 0.091
+  },
+  {
+   "concerts_since": 3,
+   "multiplier": 0.105
+  },
+  {
+   "concerts_since": 5,
+   "multiplier": 0.137
+  },
+  {
+   "concerts_since": 8,
+   "multiplier": 0.192
+  },
+  {
+   "concerts_since": 12,
+   "multiplier": 0.277
+  },
+  {
+   "concerts_since": 20,
+   "multiplier": 0.459
+  }
+ ],
+ "mcda": {
+  "weights": {
+   "fan_votes": 0.35,
+   "group_fit": 0.15,
+   "venue_fit": 0.2,
+   "album_gap": 0.15,
+   "album_momentum": 0.15
+  },
+  "rows": [
+   {
+    "rank": 1,
+    "song": "War Of Hormone",
+    "album": "Dark & Wild",
+    "note": "OT7",
+    "score": 0.9533,
+    "top_n_stability": 1.0,
+    "criteria": {
+     "fan_votes": 52.64,
+     "group_fit": 5.0,
+     "venue_fit": 5.0,
+     "album_gap": 3.59,
+     "album_momentum": 4.0
+    },
+    "selected": true
+   },
+   {
+    "rank": 2,
+    "song": "21st Century Girl",
+    "album": "Wings",
+    "note": "OT7",
+    "score": 0.871,
+    "top_n_stability": 1.0,
+    "criteria": {
+     "fan_votes": 49.09,
+     "group_fit": 5.0,
+     "venue_fit": 5.0,
+     "album_gap": 4.06,
+     "album_momentum": 2.0
+    },
+    "selected": true
+   },
+   {
+    "rank": 3,
+    "song": "Born Singer",
+    "album": "Proof",
+    "note": "OT7",
+    "score": 0.7985,
+    "top_n_stability": 0.982,
+    "criteria": {
+     "fan_votes": 45.63,
+     "group_fit": 5.0,
+     "venue_fit": 5.0,
+     "album_gap": 4.76,
+     "album_momentum": 0.0
+    },
+    "selected": true
+   },
+   {
+    "rank": 4,
+    "song": "Converse High",
+    "album": "HYYH pt. 1",
+    "note": "OT7",
+    "score": 0.7952,
+    "top_n_stability": 0.991,
+    "criteria": {
+     "fan_votes": 37.52,
+     "group_fit": 5.0,
+     "venue_fit": 5.0,
+     "album_gap": 2.41,
+     "album_momentum": 4.0
+    },
+    "selected": true
+   },
+   {
+    "rank": 5,
+    "song": "Let Me Know",
+    "album": "Dark & Wild",
+    "note": "OT7",
+    "score": 0.7914,
+    "top_n_stability": 1.0,
+    "criteria": {
+     "fan_votes": 30.6,
+     "group_fit": 5.0,
+     "venue_fit": 5.0,
+     "album_gap": 3.59,
+     "album_momentum": 4.0
+    },
+    "selected": true
+   },
+   {
+    "rank": 6,
+    "song": "2! 3!",
+    "album": "Wings",
+    "note": "OT7",
+    "score": 0.7907,
+    "top_n_stability": 1.0,
+    "criteria": {
+     "fan_votes": 38.16,
+     "group_fit": 5.0,
+     "venue_fit": 5.0,
+     "album_gap": 4.06,
+     "album_momentum": 2.0
+    },
+    "selected": true
+   },
+   {
+    "rank": 7,
+    "song": "Like",
+    "album": "2 Cool 4 Skool",
+    "note": "OT7",
+    "score": 0.7456,
+    "top_n_stability": 0.982,
+    "criteria": {
+     "fan_votes": 38.43,
+     "group_fit": 5.0,
+     "venue_fit": 5.0,
+     "album_gap": 3.82,
+     "album_momentum": 1.0
+    },
+    "selected": true
+   },
+   {
+    "rank": 8,
+    "song": "Coffee",
+    "album": "O!RUL8,2?",
+    "note": "OT7",
+    "score": 0.741,
+    "top_n_stability": 0.945,
+    "criteria": {
+     "fan_votes": 40.35,
+     "group_fit": 5.0,
+     "venue_fit": 5.0,
+     "album_gap": 3.35,
+     "album_momentum": 1.0
+    },
+    "selected": true
+   },
+   {
+    "rank": 9,
+    "song": "Rain",
+    "album": "Dark & Wild",
+    "note": "OT7",
+    "score": 0.7399,
+    "top_n_stability": 0.971,
+    "criteria": {
+     "fan_votes": 23.59,
+     "group_fit": 5.0,
+     "venue_fit": 5.0,
+     "album_gap": 3.59,
+     "album_momentum": 4.0
+    },
+    "selected": true
+   },
+   {
+    "rank": 10,
+    "song": "Yet To Come",
+    "album": "Proof",
+    "note": "OT7",
+    "score": 0.7322,
+    "top_n_stability": 0.856,
+    "criteria": {
+     "fan_votes": 36.61,
+     "group_fit": 5.0,
+     "venue_fit": 5.0,
+     "album_gap": 4.76,
+     "album_momentum": 0.0
+    },
+    "selected": true
+   },
+   {
+    "rank": 11,
+    "song": "Am I Wrong",
+    "album": "Wings",
+    "note": "OT7",
+    "score": 0.6983,
+    "top_n_stability": 0.917,
+    "criteria": {
+     "fan_votes": 25.59,
+     "group_fit": 5.0,
+     "venue_fit": 5.0,
+     "album_gap": 4.06,
+     "album_momentum": 2.0
+    },
+    "selected": true
+   },
+   {
+    "rank": 12,
+    "song": "Come Back Home",
+    "album": "Other",
+    "note": "OT7",
+    "score": 0.6868,
+    "top_n_stability": 0.481,
+    "criteria": {
+     "fan_votes": 27.87,
+     "group_fit": 5.0,
+     "venue_fit": 5.0,
+     "album_gap": 4.29,
+     "album_momentum": 1.0
+    },
+    "selected": true
+   },
+   {
+    "rank": 13,
+    "song": "The Truth Untold",
+    "album": "LY: Tear",
+    "note": "vocal line ♡",
+    "score": 0.6749,
+    "top_n_stability": 0.428,
+    "criteria": {
+     "fan_votes": 40.71,
+     "group_fit": 4.0,
+     "venue_fit": 5.0,
+     "album_gap": 1.0,
+     "album_momentum": 3.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 14,
+    "song": "My Universe",
+    "album": "Other",
+    "note": "with Coldplay",
+    "score": 0.6653,
+    "top_n_stability": 0.023,
+    "criteria": {
+     "fan_votes": 24.95,
+     "group_fit": 5.0,
+     "venue_fit": 5.0,
+     "album_gap": 4.29,
+     "album_momentum": 1.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 15,
+    "song": "2nd Grade",
+    "album": "Dark & Wild",
+    "note": "OT7",
+    "score": 0.6616,
+    "top_n_stability": 0.256,
+    "criteria": {
+     "fan_votes": 12.93,
+     "group_fit": 5.0,
+     "venue_fit": 5.0,
+     "album_gap": 3.59,
+     "album_momentum": 4.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 16,
+    "song": "We Are Bulletproof pt. 1",
+    "album": "Other",
+    "note": "OT7",
+    "score": 0.6593,
+    "top_n_stability": 0.006,
+    "criteria": {
+     "fan_votes": 24.13,
+     "group_fit": 5.0,
+     "venue_fit": 5.0,
+     "album_gap": 4.29,
+     "album_momentum": 1.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 17,
+    "song": "Could You Turn Off Your Cell Phone",
+    "album": "Dark & Wild",
+    "note": "OT7",
+    "score": 0.6355,
+    "top_n_stability": 0.1,
+    "criteria": {
+     "fan_votes": 9.38,
+     "group_fit": 5.0,
+     "venue_fit": 5.0,
+     "album_gap": 3.59,
+     "album_momentum": 4.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 18,
+    "song": "Blue & Grey",
+    "album": "BE",
+    "note": "OT7",
+    "score": 0.6185,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 26.23,
+     "group_fit": 5.0,
+     "venue_fit": 5.0,
+     "album_gap": 3.82,
+     "album_momentum": 0.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 19,
+    "song": "Moving On",
+    "album": "HYYH pt. 1",
+    "note": "OT7",
+    "score": 0.6166,
+    "top_n_stability": 0.043,
+    "criteria": {
+     "fan_votes": 13.21,
+     "group_fit": 5.0,
+     "venue_fit": 5.0,
+     "album_gap": 2.41,
+     "album_momentum": 4.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 20,
+    "song": "You Never Walk Alone",
+    "album": "YNWA",
+    "note": "OT7",
+    "score": 0.6071,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 27.23,
+     "group_fit": 5.0,
+     "venue_fit": 5.0,
+     "album_gap": 3.35,
+     "album_momentum": 0.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 21,
+    "song": "If I Ruled The World",
+    "album": "O!RUL8,2?",
+    "note": "OT7",
+    "score": 0.5924,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 20.13,
+     "group_fit": 5.0,
+     "venue_fit": 5.0,
+     "album_gap": 3.35,
+     "album_momentum": 1.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 22,
+    "song": "Outro: Do You Think It Makes Sense?",
+    "album": "Dark & Wild",
+    "note": "vocal line ♡",
+    "score": 0.5922,
+    "top_n_stability": 0.019,
+    "criteria": {
+     "fan_votes": 10.29,
+     "group_fit": 4.0,
+     "venue_fit": 5.0,
+     "album_gap": 3.59,
+     "album_momentum": 4.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 23,
+    "song": "We On",
+    "album": "O!RUL8,2?",
+    "note": "OT7",
+    "score": 0.5603,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 15.76,
+     "group_fit": 5.0,
+     "venue_fit": 5.0,
+     "album_gap": 3.35,
+     "album_momentum": 1.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 24,
+    "song": "Miss Right",
+    "album": "Skool Luv Affair",
+    "note": "OT7",
+    "score": 0.5357,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 18.76,
+     "group_fit": 5.0,
+     "venue_fit": 5.0,
+     "album_gap": 2.18,
+     "album_momentum": 1.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 25,
+    "song": "The Planet",
+    "album": "Other",
+    "note": "OT7 (no vote data)",
+    "score": 0.5188,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 5.0,
+     "group_fit": 5.0,
+     "venue_fit": 5.0,
+     "album_gap": 4.29,
+     "album_momentum": 1.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 26,
+    "song": "Outro: Her",
+    "album": "LY: Her",
+    "note": "rap line ☆",
+    "score": 0.5123,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 16.03,
+     "group_fit": 4.0,
+     "venue_fit": 5.0,
+     "album_gap": 1.47,
+     "album_momentum": 3.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 27,
+    "song": "Don't Leave Me",
+    "album": "Japanese",
+    "note": "Japanese",
+    "score": 0.501,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 33.61,
+     "group_fit": 5.0,
+     "venue_fit": 1.0,
+     "album_gap": 4.53,
+     "album_momentum": 0.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 28,
+    "song": "BTS Cypher pt. 1",
+    "album": "O!RUL8,2?",
+    "note": "rap line ☆",
+    "score": 0.4761,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 11.11,
+     "group_fit": 4.0,
+     "venue_fit": 5.0,
+     "album_gap": 3.35,
+     "album_momentum": 1.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 29,
+    "song": "Stay Gold",
+    "album": "Japanese",
+    "note": "Japanese",
+    "score": 0.4756,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 30.15,
+     "group_fit": 5.0,
+     "venue_fit": 1.0,
+     "album_gap": 4.53,
+     "album_momentum": 0.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 30,
+    "song": "Dream Glow",
+    "album": "BTS World",
+    "note": "unit ❀ (Jin Jimin JK)",
+    "score": 0.4739,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 21.86,
+     "group_fit": 2.0,
+     "venue_fit": 5.0,
+     "album_gap": 4.76,
+     "album_momentum": 0.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 31,
+    "song": "All Night",
+    "album": "BTS World",
+    "note": "unit ❀ (RM & SUGA)",
+    "score": 0.4625,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 20.31,
+     "group_fit": 2.0,
+     "venue_fit": 5.0,
+     "album_gap": 4.76,
+     "album_momentum": 0.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 32,
+    "song": "BTS Cypher pt. 2",
+    "album": "Skool Luv Affair",
+    "note": "rap line ☆",
+    "score": 0.4622,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 15.57,
+     "group_fit": 4.0,
+     "venue_fit": 5.0,
+     "album_gap": 2.18,
+     "album_momentum": 1.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 33,
+    "song": "Film Out",
+    "album": "Japanese",
+    "note": "Japanese",
+    "score": 0.4488,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 26.5,
+     "group_fit": 5.0,
+     "venue_fit": 1.0,
+     "album_gap": 4.53,
+     "album_momentum": 0.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 34,
+    "song": "Where You From",
+    "album": "Skool Luv Affair",
+    "note": "OT7",
+    "score": 0.4393,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 5.65,
+     "group_fit": 5.0,
+     "venue_fit": 5.0,
+     "album_gap": 2.18,
+     "album_momentum": 1.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 35,
+    "song": "Let Go",
+    "album": "Japanese",
+    "note": "Japanese",
+    "score": 0.4381,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 25.05,
+     "group_fit": 5.0,
+     "venue_fit": 1.0,
+     "album_gap": 4.53,
+     "album_momentum": 0.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 36,
+    "song": "Friends",
+    "album": "MOTS: 7",
+    "note": "unit ❀ (Jimin & V)",
+    "score": 0.4343,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 21.58,
+     "group_fit": 2.0,
+     "venue_fit": 5.0,
+     "album_gap": 2.88,
+     "album_momentum": 1.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 37,
+    "song": "A Brand New Day",
+    "album": "BTS World",
+    "note": "unit ❀ (V & J-Hope)",
+    "score": 0.4337,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 16.39,
+     "group_fit": 2.0,
+     "venue_fit": 5.0,
+     "album_gap": 4.76,
+     "album_momentum": 0.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 38,
+    "song": "Outro: Luv In Skool",
+    "album": "O!RUL8,2?",
+    "note": "vocal line ♡ (no vote data)",
+    "score": 0.4313,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 5.0,
+     "group_fit": 4.0,
+     "venue_fit": 5.0,
+     "album_gap": 3.35,
+     "album_momentum": 1.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 39,
+    "song": "Stay",
+    "album": "BE",
+    "note": "unit ❀ (RM Jin JK)",
+    "score": 0.4303,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 21.04,
+     "group_fit": 2.0,
+     "venue_fit": 5.0,
+     "album_gap": 3.82,
+     "album_momentum": 0.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 40,
+    "song": "Jamais Vu",
+    "album": "MOTS: Persona",
+    "note": "unit ❀ (Jin J-Hope JK)",
+    "score": 0.4211,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 26.14,
+     "group_fit": 2.0,
+     "venue_fit": 5.0,
+     "album_gap": 1.71,
+     "album_momentum": 1.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 41,
+    "song": "Lights",
+    "album": "Japanese",
+    "note": "Japanese",
+    "score": 0.4147,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 21.86,
+     "group_fit": 5.0,
+     "venue_fit": 1.0,
+     "album_gap": 4.53,
+     "album_momentum": 0.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 42,
+    "song": "Your Eyes Tell",
+    "album": "Japanese",
+    "note": "Japanese",
+    "score": 0.4093,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 21.13,
+     "group_fit": 5.0,
+     "venue_fit": 1.0,
+     "album_gap": 4.53,
+     "album_momentum": 0.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 43,
+    "song": "Fly To My Room",
+    "album": "BE",
+    "note": "unit ❀",
+    "score": 0.4015,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 17.12,
+     "group_fit": 2.0,
+     "venue_fit": 5.0,
+     "album_gap": 3.82,
+     "album_momentum": 0.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 44,
+    "song": "Outro: Propose",
+    "album": "Skool Luv Affair",
+    "note": "vocal line ♡",
+    "score": 0.3933,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 6.19,
+     "group_fit": 4.0,
+     "venue_fit": 5.0,
+     "album_gap": 2.18,
+     "album_momentum": 1.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 45,
+    "song": "Intro: Skool Luv Affair",
+    "album": "Skool Luv Affair",
+    "note": "rap line ☆ (no vote data)",
+    "score": 0.3846,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 5.0,
+     "group_fit": 4.0,
+     "venue_fit": 5.0,
+     "album_gap": 2.18,
+     "album_momentum": 1.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 46,
+    "song": "Respect",
+    "album": "MOTS: 7",
+    "note": "unit ❀ (RM & SUGA)",
+    "score": 0.34,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 8.74,
+     "group_fit": 2.0,
+     "venue_fit": 5.0,
+     "album_gap": 2.88,
+     "album_momentum": 1.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 47,
+    "song": "Good Day",
+    "album": "Japanese",
+    "note": "Japanese",
+    "score": 0.3137,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 8.11,
+     "group_fit": 5.0,
+     "venue_fit": 1.0,
+     "album_gap": 4.53,
+     "album_momentum": 0.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 48,
+    "song": "Wake Up",
+    "album": "Japanese",
+    "note": "Japanese",
+    "score": 0.3069,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 7.19,
+     "group_fit": 5.0,
+     "venue_fit": 1.0,
+     "album_gap": 4.53,
+     "album_momentum": 0.0
+    },
+    "selected": false
+   },
+   {
+    "rank": 49,
+    "song": "The Stars",
+    "album": "Japanese",
+    "note": "Japanese",
+    "score": 0.3016,
+    "top_n_stability": 0.0,
+    "criteria": {
+     "fan_votes": 6.47,
+     "group_fit": 5.0,
+     "venue_fit": 1.0,
+     "album_gap": 4.53,
+     "album_momentum": 0.0
+    },
+    "selected": false
+   }
+  ]
+ },
+ "shows": [
+  {
+   "label": "Singapore D1 · Thu 17 Dec",
+   "city": "Singapore",
+   "picks": 2,
+   "target": true,
+   "top": [
+    {
+     "song": "War Of Hormone",
+     "album": "Dark & Wild",
+     "prob": 0.0373,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "Mikrokosmos",
+     "album": "MOTS: Persona",
+     "prob": 0.0337,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Bogota, Colombia 03 Oct"
+    },
+    {
+     "song": "Go Go",
+     "album": "LY: Her",
+     "prob": 0.0322,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Arlington TX 15 Aug"
+    },
+    {
+     "song": "Telepathy",
+     "album": "BE",
+     "prob": 0.0318,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Santiago, Chile 16 Oct"
+    },
+    {
+     "song": "No More Dream",
+     "album": "2 Cool 4 Skool",
+     "prob": 0.0317,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Foxborough, MA 05 Aug"
+    },
+    {
+     "song": "Blood Sweat & Tears",
+     "album": "Wings",
+     "prob": 0.0315,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Munich, Germany 12 Jul"
+    },
+    {
+     "song": "HOME",
+     "album": "MOTS: Persona",
+     "prob": 0.0312,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Lima, Peru 07 Oct"
+    },
+    {
+     "song": "Dis-ease",
+     "album": "BE",
+     "prob": 0.0305,
+     "is_new": false,
+     "times_played": 1,
+     "last_played": "East Rutherford, NJ 01 Aug"
+    },
+    {
+     "song": "Save Me",
+     "album": "Young Forever",
+     "prob": 0.03,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Santiago, Chile 14 Oct"
+    },
+    {
+     "song": "Tomorrow",
+     "album": "Skool Luv Affair",
+     "prob": 0.0295,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Chicago, IL 27 Aug"
+    },
+    {
+     "song": "Louder than bombs",
+     "album": "MOTS: 7",
+     "prob": 0.0295,
+     "is_new": false,
+     "times_played": 1,
+     "last_played": "Munich, Germany 12 Jul"
+    },
+    {
+     "song": "We are Bulletproof: The Eternal",
+     "album": "MOTS: 7",
+     "prob": 0.0293,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Lima, Peru 09 Oct"
+    },
+    {
+     "song": "21st Century Girl",
+     "album": "Wings",
+     "prob": 0.0292,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "Dimple",
+     "album": "LY: Her",
+     "prob": 0.029,
+     "is_new": false,
+     "times_played": 1,
+     "last_played": "Busan, South Korea 13 Jun"
+    },
+    {
+     "song": "Ma City",
+     "album": "HYYH pt. 2",
+     "prob": 0.029,
+     "is_new": false,
+     "times_played": 1,
+     "last_played": "Busan, South Korea 12 Jun"
+    },
+    {
+     "song": "Spring Day",
+     "album": "YNWA",
+     "prob": 0.0288,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Los Angeles, CA 06 Sep"
+    },
+    {
+     "song": "Wings",
+     "album": "YNWA",
+     "prob": 0.0287,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Lima, Peru 07 Oct"
+    },
+    {
+     "song": "Dope",
+     "album": "HYYH pt. 1",
+     "prob": 0.0285,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Toronto, Canada 22 Aug"
+    },
+    {
+     "song": "N.O",
+     "album": "O!RUL8,2?",
+     "prob": 0.0283,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Foxborough, MA 06 Aug"
+    },
+    {
+     "song": "Silver Spoon (Baepsae)",
+     "album": "HYYH pt. 2",
+     "prob": 0.028,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Sao Paulo, Brazil 28 Oct"
+    },
+    {
+     "song": "Epilogue: Young Forever",
+     "album": "Young Forever",
+     "prob": 0.0277,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Buenos Aires, Argentina 23 Oct"
+    },
+    {
+     "song": "Permission To Dance",
+     "album": "Butter",
+     "prob": 0.0272,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Arlington TX 15 Aug"
+    },
+    {
+     "song": "Best Of Me",
+     "album": "LY: Her",
+     "prob": 0.027,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Baltimore, MD 11 Aug"
+    },
+    {
+     "song": "Jump",
+     "album": "Skool Luv Affair",
+     "prob": 0.0268,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Santiago, Chile 17 Oct"
+    },
+    {
+     "song": "Black Swan",
+     "album": "MOTS: 7",
+     "prob": 0.0268,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Sao Paulo, Brazil 28 Oct"
+    }
+   ],
+   "expected_new": 0.301
+  },
+  {
+   "label": "Singapore D2 · Sat 19 Dec",
+   "city": "Singapore",
+   "picks": 2,
+   "target": true,
+   "top": [
+    {
+     "song": "HOME",
+     "album": "MOTS: Persona",
+     "prob": 0.035,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Lima, Peru 07 Oct"
+    },
+    {
+     "song": "Go Go",
+     "album": "LY: Her",
+     "prob": 0.0313,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Arlington TX 15 Aug"
+    },
+    {
+     "song": "Mikrokosmos",
+     "album": "MOTS: Persona",
+     "prob": 0.0312,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Bogota, Colombia 03 Oct"
+    },
+    {
+     "song": "War Of Hormone",
+     "album": "Dark & Wild",
+     "prob": 0.031,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "Silver Spoon (Baepsae)",
+     "album": "HYYH pt. 2",
+     "prob": 0.0308,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Sao Paulo, Brazil 28 Oct"
+    },
+    {
+     "song": "Best Of Me",
+     "album": "LY: Her",
+     "prob": 0.0302,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Baltimore, MD 11 Aug"
+    },
+    {
+     "song": "Blood Sweat & Tears",
+     "album": "Wings",
+     "prob": 0.03,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Munich, Germany 12 Jul"
+    },
+    {
+     "song": "21st Century Girl",
+     "album": "Wings",
+     "prob": 0.0298,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "Spring Day",
+     "album": "YNWA",
+     "prob": 0.0298,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Los Angeles, CA 06 Sep"
+    },
+    {
+     "song": "Telepathy",
+     "album": "BE",
+     "prob": 0.0292,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Santiago, Chile 16 Oct"
+    },
+    {
+     "song": "Autumn Leaves",
+     "album": "HYYH pt. 2",
+     "prob": 0.029,
+     "is_new": false,
+     "times_played": 1,
+     "last_played": "East Rutherford, NJ 02 Aug"
+    },
+    {
+     "song": "Magic Shop",
+     "album": "LY: Tear",
+     "prob": 0.029,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Los Angeles, CA 01 Sep"
+    },
+    {
+     "song": "Epilogue: Young Forever",
+     "album": "Young Forever",
+     "prob": 0.0287,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Buenos Aires, Argentina 23 Oct"
+    },
+    {
+     "song": "Wings",
+     "album": "YNWA",
+     "prob": 0.0283,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Lima, Peru 07 Oct"
+    },
+    {
+     "song": "Save Me",
+     "album": "Young Forever",
+     "prob": 0.0283,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Santiago, Chile 14 Oct"
+    },
+    {
+     "song": "We are Bulletproof: The Eternal",
+     "album": "MOTS: 7",
+     "prob": 0.0283,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Lima, Peru 09 Oct"
+    },
+    {
+     "song": "ON",
+     "album": "MOTS: 7",
+     "prob": 0.0282,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Brussels, Belgium 02 Jul"
+    },
+    {
+     "song": "Louder than bombs",
+     "album": "MOTS: 7",
+     "prob": 0.0282,
+     "is_new": false,
+     "times_played": 1,
+     "last_played": "Munich, Germany 12 Jul"
+    },
+    {
+     "song": "Butterfly",
+     "album": "HYYH pt. 2",
+     "prob": 0.028,
+     "is_new": false,
+     "times_played": 1,
+     "last_played": "Arlington TX 16 Aug"
+    },
+    {
+     "song": "No More Dream",
+     "album": "2 Cool 4 Skool",
+     "prob": 0.0278,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Foxborough, MA 05 Aug"
+    },
+    {
+     "song": "Dimple",
+     "album": "LY: Her",
+     "prob": 0.0277,
+     "is_new": false,
+     "times_played": 1,
+     "last_played": "Busan, South Korea 13 Jun"
+    },
+    {
+     "song": "Jump",
+     "album": "Skool Luv Affair",
+     "prob": 0.0273,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Santiago, Chile 17 Oct"
+    },
+    {
+     "song": "Spine Breaker",
+     "album": "Skool Luv Affair",
+     "prob": 0.0272,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Santiago, Chile 17 Oct"
+    },
+    {
+     "song": "Just One Day",
+     "album": "Skool Luv Affair",
+     "prob": 0.027,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Baltimore, MD 11 Aug"
+    },
+    {
+     "song": "Ma City",
+     "album": "HYYH pt. 2",
+     "prob": 0.027,
+     "is_new": false,
+     "times_played": 1,
+     "last_played": "Busan, South Korea 12 Jun"
+    }
+   ],
+   "expected_new": 0.308
+  },
+  {
+   "label": "Singapore D3 · Sun 20 Dec",
+   "city": "Singapore",
+   "picks": 2,
+   "target": true,
+   "top": [
+    {
+     "song": "Blood Sweat & Tears",
+     "album": "Wings",
+     "prob": 0.0353,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Munich, Germany 12 Jul"
+    },
+    {
+     "song": "Telepathy",
+     "album": "BE",
+     "prob": 0.0345,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Santiago, Chile 16 Oct"
+    },
+    {
+     "song": "Mikrokosmos",
+     "album": "MOTS: Persona",
+     "prob": 0.0335,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Bogota, Colombia 03 Oct"
+    },
+    {
+     "song": "Wings",
+     "album": "YNWA",
+     "prob": 0.0335,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Lima, Peru 07 Oct"
+    },
+    {
+     "song": "21st Century Girl",
+     "album": "Wings",
+     "prob": 0.0318,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "Silver Spoon (Baepsae)",
+     "album": "HYYH pt. 2",
+     "prob": 0.031,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Sao Paulo, Brazil 28 Oct"
+    },
+    {
+     "song": "Epilogue: Young Forever",
+     "album": "Young Forever",
+     "prob": 0.0308,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Buenos Aires, Argentina 23 Oct"
+    },
+    {
+     "song": "Jump",
+     "album": "Skool Luv Affair",
+     "prob": 0.0307,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Santiago, Chile 17 Oct"
+    },
+    {
+     "song": "One More Night",
+     "album": "Arirang",
+     "prob": 0.0298,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Busan, South Korea 13 Jun"
+    },
+    {
+     "song": "Louder than bombs",
+     "album": "MOTS: 7",
+     "prob": 0.0297,
+     "is_new": false,
+     "times_played": 1,
+     "last_played": "Munich, Germany 12 Jul"
+    },
+    {
+     "song": "War Of Hormone",
+     "album": "Dark & Wild",
+     "prob": 0.0297,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "HOME",
+     "album": "MOTS: Persona",
+     "prob": 0.0292,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Lima, Peru 07 Oct"
+    },
+    {
+     "song": "Magic Shop",
+     "album": "LY: Tear",
+     "prob": 0.029,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Los Angeles, CA 01 Sep"
+    },
+    {
+     "song": "No More Dream",
+     "album": "2 Cool 4 Skool",
+     "prob": 0.0288,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Foxborough, MA 05 Aug"
+    },
+    {
+     "song": "Spring Day",
+     "album": "YNWA",
+     "prob": 0.0288,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Los Angeles, CA 06 Sep"
+    },
+    {
+     "song": "We Are Bulletproof pt. 2",
+     "album": "2 Cool 4 Skool",
+     "prob": 0.0282,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Bogota, Colombia 03 Oct"
+    },
+    {
+     "song": "Go Go",
+     "album": "LY: Her",
+     "prob": 0.0277,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Arlington TX 15 Aug"
+    },
+    {
+     "song": "Like",
+     "album": "2 Cool 4 Skool",
+     "prob": 0.0275,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "Best Of Me",
+     "album": "LY: Her",
+     "prob": 0.0273,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Baltimore, MD 11 Aug"
+    },
+    {
+     "song": "Paldogangsan",
+     "album": "O!RUL8,2?",
+     "prob": 0.0272,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Lima, Peru 09 Oct"
+    },
+    {
+     "song": "RUN",
+     "album": "HYYH pt. 2",
+     "prob": 0.0272,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Santiago, Chile 14 Oct"
+    },
+    {
+     "song": "Dionysus",
+     "album": "MOTS: Persona",
+     "prob": 0.027,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Buenos Aires, Argentina 21 Oct"
+    },
+    {
+     "song": "Butterfly",
+     "album": "HYYH pt. 2",
+     "prob": 0.027,
+     "is_new": false,
+     "times_played": 1,
+     "last_played": "Arlington TX 16 Aug"
+    },
+    {
+     "song": "Just One Day",
+     "album": "Skool Luv Affair",
+     "prob": 0.027,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Baltimore, MD 11 Aug"
+    },
+    {
+     "song": "Make it right",
+     "album": "MOTS: Persona",
+     "prob": 0.0268,
+     "is_new": false,
+     "times_played": 1,
+     "last_played": "Foxborough, MA 06 Aug"
+    }
+   ],
+   "expected_new": 0.302
+  },
+  {
+   "label": "Singapore D4 · Tue 22 Dec",
+   "city": "Singapore",
+   "picks": 2,
+   "target": true,
+   "top": [
+    {
+     "song": "Silver Spoon (Baepsae)",
+     "album": "HYYH pt. 2",
+     "prob": 0.035,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Sao Paulo, Brazil 28 Oct"
+    },
+    {
+     "song": "HOME",
+     "album": "MOTS: Persona",
+     "prob": 0.0313,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Lima, Peru 07 Oct"
+    },
+    {
+     "song": "We are Bulletproof: The Eternal",
+     "album": "MOTS: 7",
+     "prob": 0.0305,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Lima, Peru 09 Oct"
+    },
+    {
+     "song": "Magic Shop",
+     "album": "LY: Tear",
+     "prob": 0.0303,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Los Angeles, CA 01 Sep"
+    },
+    {
+     "song": "Save Me",
+     "album": "Young Forever",
+     "prob": 0.0302,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Santiago, Chile 14 Oct"
+    },
+    {
+     "song": "RUN",
+     "album": "HYYH pt. 2",
+     "prob": 0.03,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Santiago, Chile 14 Oct"
+    },
+    {
+     "song": "Mikrokosmos",
+     "album": "MOTS: Persona",
+     "prob": 0.0298,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Bogota, Colombia 03 Oct"
+    },
+    {
+     "song": "Born Singer",
+     "album": "Proof",
+     "prob": 0.0297,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "Come Back Home",
+     "album": "Other",
+     "prob": 0.0295,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "Wings",
+     "album": "YNWA",
+     "prob": 0.0293,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Lima, Peru 07 Oct"
+    },
+    {
+     "song": "Boy In Luv",
+     "album": "Skool Luv Affair",
+     "prob": 0.029,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Kaohsiung, Taiwan 21 Nov"
+    },
+    {
+     "song": "Telepathy",
+     "album": "BE",
+     "prob": 0.0287,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Santiago, Chile 16 Oct"
+    },
+    {
+     "song": "Just One Day",
+     "album": "Skool Luv Affair",
+     "prob": 0.0287,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Baltimore, MD 11 Aug"
+    },
+    {
+     "song": "Dimple",
+     "album": "LY: Her",
+     "prob": 0.028,
+     "is_new": false,
+     "times_played": 1,
+     "last_played": "Busan, South Korea 13 Jun"
+    },
+    {
+     "song": "DNA",
+     "album": "LY: Her",
+     "prob": 0.028,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Kaohsiung, Taiwan 19 Nov"
+    },
+    {
+     "song": "Blood Sweat & Tears",
+     "album": "Wings",
+     "prob": 0.0275,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Munich, Germany 12 Jul"
+    },
+    {
+     "song": "Dope",
+     "album": "HYYH pt. 1",
+     "prob": 0.0275,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Toronto, Canada 22 Aug"
+    },
+    {
+     "song": "Black Swan",
+     "album": "MOTS: 7",
+     "prob": 0.0273,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Sao Paulo, Brazil 28 Oct"
+    },
+    {
+     "song": "Go Go",
+     "album": "LY: Her",
+     "prob": 0.0273,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Arlington TX 15 Aug"
+    },
+    {
+     "song": "Butterfly",
+     "album": "HYYH pt. 2",
+     "prob": 0.027,
+     "is_new": false,
+     "times_played": 1,
+     "last_played": "Arlington TX 16 Aug"
+    },
+    {
+     "song": "Like",
+     "album": "2 Cool 4 Skool",
+     "prob": 0.0268,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "War Of Hormone",
+     "album": "Dark & Wild",
+     "prob": 0.0267,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "Epilogue: Young Forever",
+     "album": "Young Forever",
+     "prob": 0.0265,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Buenos Aires, Argentina 23 Oct"
+    },
+    {
+     "song": "Paradise",
+     "album": "LY: Tear",
+     "prob": 0.0265,
+     "is_new": false,
+     "times_played": 1,
+     "last_played": "Foxborough, MA 05 Aug"
+    },
+    {
+     "song": "Spring Day",
+     "album": "YNWA",
+     "prob": 0.0263,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Los Angeles, CA 06 Sep"
+    }
+   ],
+   "expected_new": 0.297
+  },
+  {
+   "label": "Jakarta D1 · Sat 26 Dec",
+   "city": "Jakarta",
+   "picks": 2,
+   "target": true,
+   "top": [
+    {
+     "song": "Silver Spoon (Baepsae)",
+     "album": "HYYH pt. 2",
+     "prob": 0.038,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Sao Paulo, Brazil 28 Oct"
+    },
+    {
+     "song": "Mikrokosmos",
+     "album": "MOTS: Persona",
+     "prob": 0.0308,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Bogota, Colombia 03 Oct"
+    },
+    {
+     "song": "Save Me",
+     "album": "Young Forever",
+     "prob": 0.0308,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Santiago, Chile 14 Oct"
+    },
+    {
+     "song": "War Of Hormone",
+     "album": "Dark & Wild",
+     "prob": 0.0307,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "HOME",
+     "album": "MOTS: Persona",
+     "prob": 0.0305,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Lima, Peru 07 Oct"
+    },
+    {
+     "song": "Coffee",
+     "album": "O!RUL8,2?",
+     "prob": 0.0293,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "We are Bulletproof: The Eternal",
+     "album": "MOTS: 7",
+     "prob": 0.0293,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Lima, Peru 09 Oct"
+    },
+    {
+     "song": "Wings",
+     "album": "YNWA",
+     "prob": 0.0293,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Lima, Peru 07 Oct"
+    },
+    {
+     "song": "Boy In Luv",
+     "album": "Skool Luv Affair",
+     "prob": 0.0288,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Kaohsiung, Taiwan 21 Nov"
+    },
+    {
+     "song": "One More Night",
+     "album": "Arirang",
+     "prob": 0.0283,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Busan, South Korea 13 Jun"
+    },
+    {
+     "song": "Pied Piper",
+     "album": "LY: Her",
+     "prob": 0.0283,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Bangkok, Thailand 05 Dec"
+    },
+    {
+     "song": "Come Back Home",
+     "album": "Other",
+     "prob": 0.0282,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "Telepathy",
+     "album": "BE",
+     "prob": 0.0278,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Santiago, Chile 16 Oct"
+    },
+    {
+     "song": "Spring Day",
+     "album": "YNWA",
+     "prob": 0.0277,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Los Angeles, CA 06 Sep"
+    },
+    {
+     "song": "134340",
+     "album": "LY: Tear",
+     "prob": 0.0275,
+     "is_new": false,
+     "times_played": 1,
+     "last_played": "Chicago, IL 28 Aug"
+    },
+    {
+     "song": "Life Goes On",
+     "album": "BE",
+     "prob": 0.0275,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "London, UK 06 Jul"
+    },
+    {
+     "song": "Tomorrow",
+     "album": "Skool Luv Affair",
+     "prob": 0.0273,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Chicago, IL 27 Aug"
+    },
+    {
+     "song": "21st Century Girl",
+     "album": "Wings",
+     "prob": 0.0268,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "Epilogue: Young Forever",
+     "album": "Young Forever",
+     "prob": 0.0268,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Buenos Aires, Argentina 23 Oct"
+    },
+    {
+     "song": "Love Maze",
+     "album": "LY: Tear",
+     "prob": 0.0267,
+     "is_new": false,
+     "times_played": 1,
+     "last_played": "Los Angeles, CA 02 Sep"
+    },
+    {
+     "song": "Jump",
+     "album": "Skool Luv Affair",
+     "prob": 0.0267,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Santiago, Chile 17 Oct"
+    },
+    {
+     "song": "RUN",
+     "album": "HYYH pt. 2",
+     "prob": 0.0265,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Santiago, Chile 14 Oct"
+    },
+    {
+     "song": "House of cards",
+     "album": "HYYH pt. 2",
+     "prob": 0.0263,
+     "is_new": false,
+     "times_played": 1,
+     "last_played": "Lima, Peru 10 Oct"
+    },
+    {
+     "song": "Dimple",
+     "album": "LY: Her",
+     "prob": 0.0262,
+     "is_new": false,
+     "times_played": 1,
+     "last_played": "Busan, South Korea 13 Jun"
+    },
+    {
+     "song": "Dionysus",
+     "album": "MOTS: Persona",
+     "prob": 0.0262,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Buenos Aires, Argentina 21 Oct"
+    }
+   ],
+   "expected_new": 0.303
+  },
+  {
+   "label": "Jakarta D2 · Sun 27 Dec",
+   "city": "Jakarta",
+   "picks": 2,
+   "target": true,
+   "top": [
+    {
+     "song": "Silver Spoon (Baepsae)",
+     "album": "HYYH pt. 2",
+     "prob": 0.0403,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Sao Paulo, Brazil 28 Oct"
+    },
+    {
+     "song": "Mikrokosmos",
+     "album": "MOTS: Persona",
+     "prob": 0.0325,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Bogota, Colombia 03 Oct"
+    },
+    {
+     "song": "HOME",
+     "album": "MOTS: Persona",
+     "prob": 0.0307,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Lima, Peru 07 Oct"
+    },
+    {
+     "song": "Wings",
+     "album": "YNWA",
+     "prob": 0.03,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Lima, Peru 07 Oct"
+    },
+    {
+     "song": "Telepathy",
+     "album": "BE",
+     "prob": 0.0298,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Santiago, Chile 16 Oct"
+    },
+    {
+     "song": "We are Bulletproof: The Eternal",
+     "album": "MOTS: 7",
+     "prob": 0.0298,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Lima, Peru 09 Oct"
+    },
+    {
+     "song": "Boy In Luv",
+     "album": "Skool Luv Affair",
+     "prob": 0.0297,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Kaohsiung, Taiwan 21 Nov"
+    },
+    {
+     "song": "Tomorrow",
+     "album": "Skool Luv Affair",
+     "prob": 0.0288,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Chicago, IL 27 Aug"
+    },
+    {
+     "song": "Pied Piper",
+     "album": "LY: Her",
+     "prob": 0.0283,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Bangkok, Thailand 05 Dec"
+    },
+    {
+     "song": "RUN",
+     "album": "HYYH pt. 2",
+     "prob": 0.028,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Santiago, Chile 14 Oct"
+    },
+    {
+     "song": "Jump",
+     "album": "Skool Luv Affair",
+     "prob": 0.0278,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Santiago, Chile 17 Oct"
+    },
+    {
+     "song": "Save Me",
+     "album": "Young Forever",
+     "prob": 0.0278,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Santiago, Chile 14 Oct"
+    },
+    {
+     "song": "Magic Shop",
+     "album": "LY: Tear",
+     "prob": 0.0278,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Los Angeles, CA 01 Sep"
+    },
+    {
+     "song": "Black Swan",
+     "album": "MOTS: 7",
+     "prob": 0.0277,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Sao Paulo, Brazil 28 Oct"
+    },
+    {
+     "song": "Epilogue: Young Forever",
+     "album": "Young Forever",
+     "prob": 0.0275,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Buenos Aires, Argentina 23 Oct"
+    },
+    {
+     "song": "Spring Day",
+     "album": "YNWA",
+     "prob": 0.0275,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Los Angeles, CA 06 Sep"
+    },
+    {
+     "song": "21st Century Girl",
+     "album": "Wings",
+     "prob": 0.0272,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "So What",
+     "album": "LY: Tear",
+     "prob": 0.027,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Bangkok, Thailand 06 Dec"
+    },
+    {
+     "song": "Spine Breaker",
+     "album": "Skool Luv Affair",
+     "prob": 0.0268,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Santiago, Chile 17 Oct"
+    },
+    {
+     "song": "No More Dream",
+     "album": "2 Cool 4 Skool",
+     "prob": 0.0267,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Foxborough, MA 05 Aug"
+    },
+    {
+     "song": "Like",
+     "album": "2 Cool 4 Skool",
+     "prob": 0.0265,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "War Of Hormone",
+     "album": "Dark & Wild",
+     "prob": 0.0263,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "We Are Bulletproof pt. 2",
+     "album": "2 Cool 4 Skool",
+     "prob": 0.026,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Bogota, Colombia 03 Oct"
+    },
+    {
+     "song": "Whalien 52",
+     "album": "HYYH pt. 2",
+     "prob": 0.026,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Bangkok, Thailand 05 Dec"
+    },
+    {
+     "song": "Dis-ease",
+     "album": "BE",
+     "prob": 0.0257,
+     "is_new": false,
+     "times_played": 1,
+     "last_played": "East Rutherford, NJ 01 Aug"
+    }
+   ],
+   "expected_new": 0.285
+  },
+  {
+   "label": "Jakarta D3 · Tue 29 Dec",
+   "city": "Jakarta",
+   "picks": 2,
+   "target": true,
+   "top": [
+    {
+     "song": "Silver Spoon (Baepsae)",
+     "album": "HYYH pt. 2",
+     "prob": 0.0418,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Sao Paulo, Brazil 28 Oct"
+    },
+    {
+     "song": "Boy In Luv",
+     "album": "Skool Luv Affair",
+     "prob": 0.0375,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Kaohsiung, Taiwan 21 Nov"
+    },
+    {
+     "song": "HOME",
+     "album": "MOTS: Persona",
+     "prob": 0.0333,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Lima, Peru 07 Oct"
+    },
+    {
+     "song": "Save Me",
+     "album": "Young Forever",
+     "prob": 0.0318,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Santiago, Chile 14 Oct"
+    },
+    {
+     "song": "Wings",
+     "album": "YNWA",
+     "prob": 0.0315,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Lima, Peru 07 Oct"
+    },
+    {
+     "song": "Pied Piper",
+     "album": "LY: Her",
+     "prob": 0.031,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Bangkok, Thailand 05 Dec"
+    },
+    {
+     "song": "Mikrokosmos",
+     "album": "MOTS: Persona",
+     "prob": 0.031,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Bogota, Colombia 03 Oct"
+    },
+    {
+     "song": "War Of Hormone",
+     "album": "Dark & Wild",
+     "prob": 0.0297,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "Black Swan",
+     "album": "MOTS: 7",
+     "prob": 0.0295,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Sao Paulo, Brazil 28 Oct"
+    },
+    {
+     "song": "RUN",
+     "album": "HYYH pt. 2",
+     "prob": 0.0295,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Santiago, Chile 14 Oct"
+    },
+    {
+     "song": "So What",
+     "album": "LY: Tear",
+     "prob": 0.029,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Bangkok, Thailand 06 Dec"
+    },
+    {
+     "song": "Attack On Bangtan",
+     "album": "O!RUL8,2?",
+     "prob": 0.0288,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Kuala Lumpur, Malaysia 12 Dec"
+    },
+    {
+     "song": "Telepathy",
+     "album": "BE",
+     "prob": 0.0283,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Santiago, Chile 16 Oct"
+    },
+    {
+     "song": "Am I Wrong",
+     "album": "Wings",
+     "prob": 0.0277,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "Spine Breaker",
+     "album": "Skool Luv Affair",
+     "prob": 0.0275,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Santiago, Chile 17 Oct"
+    },
+    {
+     "song": "21st Century Girl",
+     "album": "Wings",
+     "prob": 0.0273,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "Spring Day",
+     "album": "YNWA",
+     "prob": 0.027,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Los Angeles, CA 06 Sep"
+    },
+    {
+     "song": "Blood Sweat & Tears",
+     "album": "Wings",
+     "prob": 0.0268,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Munich, Germany 12 Jul"
+    },
+    {
+     "song": "DNA",
+     "album": "LY: Her",
+     "prob": 0.0267,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Kaohsiung, Taiwan 19 Nov"
+    },
+    {
+     "song": "Epilogue: Young Forever",
+     "album": "Young Forever",
+     "prob": 0.0265,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Buenos Aires, Argentina 23 Oct"
+    },
+    {
+     "song": "Come Back Home",
+     "album": "Other",
+     "prob": 0.0265,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "House of cards",
+     "album": "HYYH pt. 2",
+     "prob": 0.0263,
+     "is_new": false,
+     "times_played": 1,
+     "last_played": "Lima, Peru 10 Oct"
+    },
+    {
+     "song": "Butterfly",
+     "album": "HYYH pt. 2",
+     "prob": 0.0262,
+     "is_new": false,
+     "times_played": 1,
+     "last_played": "Arlington TX 16 Aug"
+    },
+    {
+     "song": "Whalien 52",
+     "album": "HYYH pt. 2",
+     "prob": 0.0258,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Bangkok, Thailand 05 Dec"
+    },
+    {
+     "song": "Airplane pt. 2",
+     "album": "LY: Tear",
+     "prob": 0.0255,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Sao Paulo, Brazil 30 Oct"
+    }
+   ],
+   "expected_new": 0.296
+  }
+ ],
+ "cities": [
+  {
+   "city": "Singapore",
+   "n_shows": 4,
+   "top": [
+    {
+     "song": "HOME",
+     "album": "MOTS: Persona",
+     "prob": 0.1233,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Lima, Peru 07 Oct"
+    },
+    {
+     "song": "War Of Hormone",
+     "album": "Dark & Wild",
+     "prob": 0.1227,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "Blood Sweat & Tears",
+     "album": "Wings",
+     "prob": 0.1215,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Munich, Germany 12 Jul"
+    },
+    {
+     "song": "Telepathy",
+     "album": "BE",
+     "prob": 0.1203,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Santiago, Chile 16 Oct"
+    },
+    {
+     "song": "Mikrokosmos",
+     "album": "MOTS: Persona",
+     "prob": 0.1195,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Bogota, Colombia 03 Oct"
+    },
+    {
+     "song": "Go Go",
+     "album": "LY: Her",
+     "prob": 0.1168,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Arlington TX 15 Aug"
+    },
+    {
+     "song": "21st Century Girl",
+     "album": "Wings",
+     "prob": 0.1155,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "Magic Shop",
+     "album": "LY: Tear",
+     "prob": 0.1133,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Los Angeles, CA 01 Sep"
+    },
+    {
+     "song": "Silver Spoon (Baepsae)",
+     "album": "HYYH pt. 2",
+     "prob": 0.1127,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Sao Paulo, Brazil 28 Oct"
+    },
+    {
+     "song": "We are Bulletproof: The Eternal",
+     "album": "MOTS: 7",
+     "prob": 0.1118,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Lima, Peru 09 Oct"
+    },
+    {
+     "song": "Spring Day",
+     "album": "YNWA",
+     "prob": 0.111,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Los Angeles, CA 06 Sep"
+    },
+    {
+     "song": "No More Dream",
+     "album": "2 Cool 4 Skool",
+     "prob": 0.111,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Foxborough, MA 05 Aug"
+    },
+    {
+     "song": "Wings",
+     "album": "YNWA",
+     "prob": 0.1103,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Lima, Peru 07 Oct"
+    },
+    {
+     "song": "Epilogue: Young Forever",
+     "album": "Young Forever",
+     "prob": 0.1102,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Buenos Aires, Argentina 23 Oct"
+    },
+    {
+     "song": "Save Me",
+     "album": "Young Forever",
+     "prob": 0.1093,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Santiago, Chile 14 Oct"
+    },
+    {
+     "song": "Louder than bombs",
+     "album": "MOTS: 7",
+     "prob": 0.109,
+     "is_new": false,
+     "times_played": 1,
+     "last_played": "Munich, Germany 12 Jul"
+    },
+    {
+     "song": "Dimple",
+     "album": "LY: Her",
+     "prob": 0.1077,
+     "is_new": false,
+     "times_played": 1,
+     "last_played": "Busan, South Korea 13 Jun"
+    },
+    {
+     "song": "Best Of Me",
+     "album": "LY: Her",
+     "prob": 0.1075,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Baltimore, MD 11 Aug"
+    },
+    {
+     "song": "Born Singer",
+     "album": "Proof",
+     "prob": 0.1072,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "RUN",
+     "album": "HYYH pt. 2",
+     "prob": 0.1067,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Santiago, Chile 14 Oct"
+    },
+    {
+     "song": "Butterfly",
+     "album": "HYYH pt. 2",
+     "prob": 0.1063,
+     "is_new": false,
+     "times_played": 1,
+     "last_played": "Arlington TX 16 Aug"
+    },
+    {
+     "song": "Jump",
+     "album": "Skool Luv Affair",
+     "prob": 0.1063,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Santiago, Chile 17 Oct"
+    },
+    {
+     "song": "Just One Day",
+     "album": "Skool Luv Affair",
+     "prob": 0.1062,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Baltimore, MD 11 Aug"
+    },
+    {
+     "song": "Dope",
+     "album": "HYYH pt. 1",
+     "prob": 0.106,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Toronto, Canada 22 Aug"
+    },
+    {
+     "song": "Tomorrow",
+     "album": "Skool Luv Affair",
+     "prob": 0.1048,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Chicago, IL 27 Aug"
+    },
+    {
+     "song": "Come Back Home",
+     "album": "Other",
+     "prob": 0.1035,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "Like",
+     "album": "2 Cool 4 Skool",
+     "prob": 0.1033,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "Dis-ease",
+     "album": "BE",
+     "prob": 0.1033,
+     "is_new": false,
+     "times_played": 1,
+     "last_played": "East Rutherford, NJ 01 Aug"
+    },
+    {
+     "song": "We Are Bulletproof pt. 2",
+     "album": "2 Cool 4 Skool",
+     "prob": 0.1027,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Bogota, Colombia 03 Oct"
+    },
+    {
+     "song": "One More Night",
+     "album": "Arirang",
+     "prob": 0.1017,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Busan, South Korea 13 Jun"
+    }
+   ],
+   "p_at_least_one_new": 0.719
+  },
+  {
+   "city": "Jakarta",
+   "n_shows": 3,
+   "top": [
+    {
+     "song": "Silver Spoon (Baepsae)",
+     "album": "HYYH pt. 2",
+     "prob": 0.1047,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Sao Paulo, Brazil 28 Oct"
+    },
+    {
+     "song": "HOME",
+     "album": "MOTS: Persona",
+     "prob": 0.0932,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Lima, Peru 07 Oct"
+    },
+    {
+     "song": "Save Me",
+     "album": "Young Forever",
+     "prob": 0.0885,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Santiago, Chile 14 Oct"
+    },
+    {
+     "song": "War Of Hormone",
+     "album": "Dark & Wild",
+     "prob": 0.0865,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "Mikrokosmos",
+     "album": "MOTS: Persona",
+     "prob": 0.0857,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Bogota, Colombia 03 Oct"
+    },
+    {
+     "song": "Telepathy",
+     "album": "BE",
+     "prob": 0.0838,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Santiago, Chile 16 Oct"
+    },
+    {
+     "song": "Wings",
+     "album": "YNWA",
+     "prob": 0.0827,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Lima, Peru 07 Oct"
+    },
+    {
+     "song": "We are Bulletproof: The Eternal",
+     "album": "MOTS: 7",
+     "prob": 0.0825,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Lima, Peru 09 Oct"
+    },
+    {
+     "song": "RUN",
+     "album": "HYYH pt. 2",
+     "prob": 0.0815,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Santiago, Chile 14 Oct"
+    },
+    {
+     "song": "21st Century Girl",
+     "album": "Wings",
+     "prob": 0.0808,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "Spring Day",
+     "album": "YNWA",
+     "prob": 0.0802,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Los Angeles, CA 06 Sep"
+    },
+    {
+     "song": "Boy In Luv",
+     "album": "Skool Luv Affair",
+     "prob": 0.0802,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Kaohsiung, Taiwan 21 Nov"
+    },
+    {
+     "song": "Black Swan",
+     "album": "MOTS: 7",
+     "prob": 0.0795,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Sao Paulo, Brazil 28 Oct"
+    },
+    {
+     "song": "Epilogue: Young Forever",
+     "album": "Young Forever",
+     "prob": 0.0792,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Buenos Aires, Argentina 23 Oct"
+    },
+    {
+     "song": "Coffee",
+     "album": "O!RUL8,2?",
+     "prob": 0.0787,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "Tomorrow",
+     "album": "Skool Luv Affair",
+     "prob": 0.0782,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Chicago, IL 27 Aug"
+    },
+    {
+     "song": "Come Back Home",
+     "album": "Other",
+     "prob": 0.078,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "Jump",
+     "album": "Skool Luv Affair",
+     "prob": 0.0778,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Santiago, Chile 17 Oct"
+    },
+    {
+     "song": "Spine Breaker",
+     "album": "Skool Luv Affair",
+     "prob": 0.077,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Santiago, Chile 17 Oct"
+    },
+    {
+     "song": "Blood Sweat & Tears",
+     "album": "Wings",
+     "prob": 0.0763,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Munich, Germany 12 Jul"
+    },
+    {
+     "song": "House of cards",
+     "album": "HYYH pt. 2",
+     "prob": 0.0758,
+     "is_new": false,
+     "times_played": 1,
+     "last_played": "Lima, Peru 10 Oct"
+    },
+    {
+     "song": "Born Singer",
+     "album": "Proof",
+     "prob": 0.0757,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "Am I Wrong",
+     "album": "Wings",
+     "prob": 0.0748,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "Magic Shop",
+     "album": "LY: Tear",
+     "prob": 0.0743,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Los Angeles, CA 01 Sep"
+    },
+    {
+     "song": "Just One Day",
+     "album": "Skool Luv Affair",
+     "prob": 0.0737,
+     "is_new": false,
+     "times_played": 2,
+     "last_played": "Baltimore, MD 11 Aug"
+    },
+    {
+     "song": "Like",
+     "album": "2 Cool 4 Skool",
+     "prob": 0.0737,
+     "is_new": true,
+     "times_played": 0,
+     "last_played": null
+    },
+    {
+     "song": "Pied Piper",
+     "album": "LY: Her",
+     "prob": 0.0735,
+     "is_new": false,
+     "times_played": 4,
+     "last_played": "Bangkok, Thailand 05 Dec"
+    },
+    {
+     "song": "Dionysus",
+     "album": "MOTS: Persona",
+     "prob": 0.0732,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Buenos Aires, Argentina 21 Oct"
+    },
+    {
+     "song": "Dope",
+     "album": "HYYH pt. 1",
+     "prob": 0.0728,
+     "is_new": false,
+     "times_played": 3,
+     "last_played": "Toronto, Canada 22 Aug"
+    },
+    {
+     "song": "Love Maze",
+     "album": "LY: Tear",
+     "prob": 0.0728,
+     "is_new": false,
+     "times_played": 1,
+     "last_played": "Los Angeles, CA 02 Sep"
+    }
+   ],
+   "p_at_least_one_new": 0.608
+  }
+ ],
+ "history": {
+  "most_played": [
+   {
+    "song": "Mikrokosmos",
+    "n": 4,
+    "album": "MOTS: Persona"
+   },
+   {
+    "song": "I Need U",
+    "n": 4,
+    "album": "HYYH pt. 1"
+   },
+   {
+    "song": "Boy With Luv",
+    "n": 4,
+    "album": "MOTS: Persona"
+   },
+   {
+    "song": "Pied Piper",
+    "n": 4,
+    "album": "LY: Her"
+   },
+   {
+    "song": "Silver Spoon (Baepsae)",
+    "n": 4,
+    "album": "HYYH pt. 2"
+   },
+   {
+    "song": "Wings",
+    "n": 4,
+    "album": "YNWA"
+   },
+   {
+    "song": "Boy In Luv",
+    "n": 4,
+    "album": "Skool Luv Affair"
+   },
+   {
+    "song": "So What",
+    "n": 4,
+    "album": "LY: Tear"
+   },
+   {
+    "song": "DNA",
+    "n": 3,
+    "album": "LY: Her"
+   },
+   {
+    "song": "Spring Day",
+    "n": 3,
+    "album": "YNWA"
+   },
+   {
+    "song": "RUN",
+    "n": 3,
+    "album": "HYYH pt. 2"
+   },
+   {
+    "song": "Save Me",
+    "n": 3,
+    "album": "Young Forever"
+   },
+   {
+    "song": "Dope",
+    "n": 3,
+    "album": "HYYH pt. 1"
+   },
+   {
+    "song": "Permission To Dance",
+    "n": 3,
+    "album": "Butter"
+   },
+   {
+    "song": "Magic Shop",
+    "n": 3,
+    "album": "LY: Tear"
+   },
+   {
+    "song": "Dionysus",
+    "n": 3,
+    "album": "MOTS: Persona"
+   },
+   {
+    "song": "Best Of Me",
+    "n": 3,
+    "album": "LY: Her"
+   },
+   {
+    "song": "Airplane pt. 2",
+    "n": 3,
+    "album": "LY: Tear"
+   },
+   {
+    "song": "Anpanman",
+    "n": 3,
+    "album": "LY: Tear"
+   },
+   {
+    "song": "Go Go",
+    "n": 3,
+    "album": "LY: Her"
+   }
+  ],
+  "albums": [
+   {
+    "album": "LY: Tear",
+    "n": 17
+   },
+   {
+    "album": "LY: Her",
+    "n": 15
+   },
+   {
+    "album": "MOTS: Persona",
+    "n": 14
+   },
+   {
+    "album": "HYYH pt. 2",
+    "n": 13
+   },
+   {
+    "album": "Skool Luv Affair",
+    "n": 12
+   },
+   {
+    "album": "HYYH pt. 1",
+    "n": 11
+   },
+   {
+    "album": "MOTS: 7",
+    "n": 9
+   },
+   {
+    "album": "YNWA",
+    "n": 7
+   },
+   {
+    "album": "O!RUL8,2?",
+    "n": 7
+   },
+   {
+    "album": "Dark & Wild",
+    "n": 6
+   },
+   {
+    "album": "Young Forever",
+    "n": 5
+   },
+   {
+    "album": "BE",
+    "n": 5
+   },
+   {
+    "album": "2 Cool 4 Skool",
+    "n": 5
+   },
+   {
+    "album": "Wings",
+    "n": 4
+   },
+   {
+    "album": "Other",
+    "n": 3
+   },
+   {
+    "album": "Butter",
+    "n": 3
+   },
+   {
+    "album": "Japanese",
+    "n": 2
+   },
+   {
+    "album": "Arirang",
+    "n": 2
+   },
+   {
+    "album": "LY: Answer",
+    "n": 2
+   },
+   {
+    "album": "Proof",
+    "n": 1
+   },
+   {
+    "album": "BTS World",
+    "n": 1
+   }
+  ],
+  "debut_curve": [
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22,
+   24,
+   25,
+   27,
+   28,
+   29,
+   30,
+   32,
+   33,
+   35,
+   38,
+   40,
+   40,
+   40,
+   41,
+   42,
+   42,
+   43,
+   43,
+   44,
+   45,
+   46,
+   47,
+   48,
+   49,
+   50,
+   51,
+   51,
+   51,
+   52,
+   52,
+   54,
+   55,
+   56,
+   56,
+   57,
+   58,
+   59,
+   60,
+   60,
+   60,
+   60,
+   62,
+   62,
+   63,
+   63,
+   64,
+   64,
+   66,
+   66,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71,
+   71,
+   72,
+   73,
+   74
+  ],
+  "concerts": [
+   {
+    "n": 1,
+    "city": "Seoul, South Korea",
+    "date": "2026-04-09",
+    "songs": [
+     "Mikrokosmos",
+     "I Need U"
+    ],
+    "rows": [
+     {
+      "song": "Mikrokosmos",
+      "album": "MOTS: Persona",
+      "dance": false,
+      "note": "",
+      "debut": true
+     },
+     {
+      "song": "I Need U",
+      "album": "HYYH pt. 1",
+      "dance": true,
+      "note": "",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 2,
+    "city": "Seoul, South Korea",
+    "date": "2026-04-11",
+    "songs": [
+     "Take Two",
+     "DNA"
+    ],
+    "rows": [
+     {
+      "song": "Take Two",
+      "album": "Other",
+      "dance": false,
+      "note": "First time live",
+      "debut": true
+     },
+     {
+      "song": "DNA",
+      "album": "LY: Her",
+      "dance": true,
+      "note": "",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 3,
+    "city": "Seoul, South Korea",
+    "date": "2026-04-12",
+    "songs": [
+     "Spring Day",
+     "RUN"
+    ],
+    "rows": [
+     {
+      "song": "Spring Day",
+      "album": "YNWA",
+      "dance": true,
+      "note": "DJ spin that shit! - Namjoon",
+      "debut": true
+     },
+     {
+      "song": "RUN",
+      "album": "HYYH pt. 2",
+      "dance": true,
+      "note": "",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 4,
+    "city": "Tokyo, Japan",
+    "date": "2026-04-17",
+    "songs": [
+     "Save Me",
+     "Crystal Snow"
+    ],
+    "rows": [
+     {
+      "song": "Save Me",
+      "album": "Young Forever",
+      "dance": true,
+      "note": "",
+      "debut": true
+     },
+     {
+      "song": "Crystal Snow",
+      "album": "Japanese",
+      "dance": false,
+      "note": "First time live in 8 years",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 5,
+    "city": "Tokyo, Japan",
+    "date": "2026-04-18",
+    "songs": [
+     "Dope",
+     "For You"
+    ],
+    "rows": [
+     {
+      "song": "Dope",
+      "album": "HYYH pt. 1",
+      "dance": true,
+      "note": "",
+      "debut": true
+     },
+     {
+      "song": "For You",
+      "album": "Japanese",
+      "dance": true,
+      "note": "",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 6,
+    "city": "Tampa, FL",
+    "date": "2026-04-25",
+    "songs": [
+     "Permission To Dance",
+     "Magic Shop"
+    ],
+    "rows": [
+     {
+      "song": "Permission To Dance",
+      "album": "Butter",
+      "dance": true,
+      "note": "",
+      "debut": true
+     },
+     {
+      "song": "Magic Shop",
+      "album": "LY: Tear",
+      "dance": false,
+      "note": "",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 7,
+    "city": "Tampa, FL",
+    "date": "2026-04-26",
+    "songs": [
+     "Boy With Luv",
+     "Pied Piper"
+    ],
+    "rows": [
+     {
+      "song": "Boy With Luv",
+      "album": "MOTS: Persona",
+      "dance": true,
+      "note": "",
+      "debut": true
+     },
+     {
+      "song": "Pied Piper",
+      "album": "LY: Her",
+      "dance": true,
+      "note": "",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 8,
+    "city": "Tampa, FL",
+    "date": "2026-04-28",
+    "songs": [
+     "Life Goes On",
+     "Silver Spoon (Baepsae)"
+    ],
+    "rows": [
+     {
+      "song": "Life Goes On",
+      "album": "BE",
+      "dance": false,
+      "note": "",
+      "debut": true
+     },
+     {
+      "song": "Silver Spoon (Baepsae)",
+      "album": "HYYH pt. 2",
+      "dance": true,
+      "note": "Everyone did THAT move",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 9,
+    "city": "El Paso, TX",
+    "date": "2026-05-02",
+    "songs": [
+     "ON",
+     "Wings"
+    ],
+    "rows": [
+     {
+      "song": "ON",
+      "album": "MOTS: 7",
+      "dance": true,
+      "note": "",
+      "debut": true
+     },
+     {
+      "song": "Wings",
+      "album": "YNWA",
+      "dance": false,
+      "note": "Played the ver. from YNWA",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 10,
+    "city": "El Paso, TX",
+    "date": "2026-05-03",
+    "songs": [
+     "Dionysus",
+     "Best Of Me"
+    ],
+    "rows": [
+     {
+      "song": "Dionysus",
+      "album": "MOTS: Persona",
+      "dance": true,
+      "note": "",
+      "debut": true
+     },
+     {
+      "song": "Best Of Me",
+      "album": "LY: Her",
+      "dance": false,
+      "note": "",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 11,
+    "city": "Mexico City, Mexico",
+    "date": "2026-05-07",
+    "songs": [
+     "Boy In Luv",
+     "So What"
+    ],
+    "rows": [
+     {
+      "song": "Boy In Luv",
+      "album": "Skool Luv Affair",
+      "dance": true,
+      "note": "First OT7 choreo",
+      "debut": true
+     },
+     {
+      "song": "So What",
+      "album": "LY: Tear",
+      "dance": true,
+      "note": "",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 12,
+    "city": "Mexico City, Mexico",
+    "date": "2026-05-09",
+    "songs": [
+     "We Are Bulletproof pt. 2",
+     "Just One Day"
+    ],
+    "rows": [
+     {
+      "song": "We Are Bulletproof pt. 2",
+      "album": "2 Cool 4 Skool",
+      "dance": true,
+      "note": "Jimin did his iconic area!",
+      "debut": true
+     },
+     {
+      "song": "Just One Day",
+      "album": "Skool Luv Affair",
+      "dance": true,
+      "note": "",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 13,
+    "city": "Mexico City, Mexico",
+    "date": "2026-05-10",
+    "songs": [
+     "Airplane pt. 2",
+     "Spring Day"
+    ],
+    "rows": [
+     {
+      "song": "Airplane pt. 2",
+      "album": "LY: Tear",
+      "dance": false,
+      "note": "",
+      "debut": true
+     },
+     {
+      "song": "Spring Day",
+      "album": "YNWA",
+      "dance": true,
+      "note": "First repeat!",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 14,
+    "city": "Stanford, CA",
+    "date": "2026-05-16",
+    "songs": [
+     "N.O",
+     "Anpanman"
+    ],
+    "rows": [
+     {
+      "song": "N.O",
+      "album": "O!RUL8,2?",
+      "dance": true,
+      "note": "NEW",
+      "debut": true
+     },
+     {
+      "song": "Anpanman",
+      "album": "LY: Tear",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 15,
+    "city": "Stanford, CA",
+    "date": "2026-05-17",
+    "songs": [
+     "Dope",
+     "Blood Sweat & Tears"
+    ],
+    "rows": [
+     {
+      "song": "Dope",
+      "album": "HYYH pt. 1",
+      "dance": false,
+      "note": "2nd repeated song",
+      "debut": false
+     },
+     {
+      "song": "Blood Sweat & Tears",
+      "album": "Wings",
+      "dance": true,
+      "note": "NEW",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 16,
+    "city": "Stanford, CA",
+    "date": "2026-05-19",
+    "songs": [
+     "I Need U",
+     "No More Dream"
+    ],
+    "rows": [
+     {
+      "song": "I Need U",
+      "album": "HYYH pt. 1",
+      "dance": false,
+      "note": "3rd repeated song",
+      "debut": false
+     },
+     {
+      "song": "No More Dream",
+      "album": "2 Cool 4 Skool",
+      "dance": true,
+      "note": "Jimin & JK abs",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 17,
+    "city": "Las Vegas, NV",
+    "date": "2026-05-23",
+    "songs": [
+     "Permission To Dance",
+     "Go Go"
+    ],
+    "rows": [
+     {
+      "song": "Permission To Dance",
+      "album": "Butter",
+      "dance": true,
+      "note": "repeat",
+      "debut": false
+     },
+     {
+      "song": "Go Go",
+      "album": "LY: Her",
+      "dance": true,
+      "note": "NEW",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 18,
+    "city": "Las Vegas, NV",
+    "date": "2026-05-24",
+    "songs": [
+     "Black Swan",
+     "Spine Breaker"
+    ],
+    "rows": [
+     {
+      "song": "Black Swan",
+      "album": "MOTS: 7",
+      "dance": true,
+      "note": "NEW",
+      "debut": true
+     },
+     {
+      "song": "Spine Breaker",
+      "album": "Skool Luv Affair",
+      "dance": true,
+      "note": "NEW",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 19,
+    "city": "Las Vegas, NV",
+    "date": "2026-05-27",
+    "songs": [
+     "Anpanman",
+     "Attack On Bangtan"
+    ],
+    "rows": [
+     {
+      "song": "Anpanman",
+      "album": "LY: Tear",
+      "dance": false,
+      "note": "NEW",
+      "debut": false
+     },
+     {
+      "song": "Attack On Bangtan",
+      "album": "O!RUL8,2?",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 20,
+    "city": "Las Vegas, NV",
+    "date": "2026-05-28",
+    "songs": [
+     "Boyz With Fun",
+     "Danger"
+    ],
+    "rows": [
+     {
+      "song": "Boyz With Fun",
+      "album": "HYYH pt. 1",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     },
+     {
+      "song": "Danger",
+      "album": "Dark & Wild",
+      "dance": true,
+      "note": "NEW",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 21,
+    "city": "Busan, South Korea",
+    "date": "2026-06-12",
+    "songs": [
+     "Paldogangsan",
+     "Ma City",
+     "One More Night"
+    ],
+    "rows": [
+     {
+      "song": "Paldogangsan",
+      "album": "O!RUL8,2?",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     },
+     {
+      "song": "Ma City",
+      "album": "HYYH pt. 2",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     },
+     {
+      "song": "One More Night",
+      "album": "Arirang",
+      "dance": false,
+      "note": "Replaced Please",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 22,
+    "city": "Busan, South Korea",
+    "date": "2026-06-13",
+    "songs": [
+     "Dimple",
+     "DDAENG",
+     "Magic Shop",
+     "One More Night"
+    ],
+    "rows": [
+     {
+      "song": "Dimple",
+      "album": "LY: Her",
+      "dance": true,
+      "note": "NEW",
+      "debut": true
+     },
+     {
+      "song": "DDAENG",
+      "album": "Other",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     },
+     {
+      "song": "Magic Shop",
+      "album": "LY: Tear",
+      "dance": false,
+      "note": "BONUS surprise song, repeat",
+      "debut": false
+     },
+     {
+      "song": "One More Night",
+      "album": "Arirang",
+      "dance": false,
+      "note": "Replaced Please again",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 23,
+    "city": "Madrid, Spain",
+    "date": "2026-06-26",
+    "songs": [
+     "Airplane pt. 2",
+     "Wings"
+    ],
+    "rows": [
+     {
+      "song": "Airplane pt. 2",
+      "album": "LY: Tear",
+      "dance": false,
+      "note": "repeat",
+      "debut": false
+     },
+     {
+      "song": "Wings",
+      "album": "YNWA",
+      "dance": false,
+      "note": "repeat",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 24,
+    "city": "Madrid, Spain",
+    "date": "2026-06-27",
+    "songs": [
+     "Mikrokosmos",
+     "Best Of Me"
+    ],
+    "rows": [
+     {
+      "song": "Mikrokosmos",
+      "album": "MOTS: Persona",
+      "dance": false,
+      "note": "repeat",
+      "debut": false
+     },
+     {
+      "song": "Best Of Me",
+      "album": "LY: Her",
+      "dance": false,
+      "note": "repeat",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 25,
+    "city": "Brussels, Belgium",
+    "date": "2026-07-01",
+    "songs": [
+     "Tomorrow",
+     "Boy With Luv"
+    ],
+    "rows": [
+     {
+      "song": "Tomorrow",
+      "album": "Skool Luv Affair",
+      "dance": true,
+      "note": "first time live in 8 years",
+      "debut": true
+     },
+     {
+      "song": "Boy With Luv",
+      "album": "MOTS: Persona",
+      "dance": false,
+      "note": "repeat",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 26,
+    "city": "Brussels, Belgium",
+    "date": "2026-07-02",
+    "songs": [
+     "ON",
+     "For Youth"
+    ],
+    "rows": [
+     {
+      "song": "ON",
+      "album": "MOTS: 7",
+      "dance": true,
+      "note": "repeat",
+      "debut": false
+     },
+     {
+      "song": "For Youth",
+      "album": "Proof",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 27,
+    "city": "London, UK",
+    "date": "2026-07-06",
+    "songs": [
+     "Life Goes On",
+     "Dionysus"
+    ],
+    "rows": [
+     {
+      "song": "Life Goes On",
+      "album": "BE",
+      "dance": false,
+      "note": "repeat",
+      "debut": false
+     },
+     {
+      "song": "Dionysus",
+      "album": "MOTS: Persona",
+      "dance": false,
+      "note": "repeat",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 28,
+    "city": "London, UK",
+    "date": "2026-07-07",
+    "songs": [
+     "Save Me",
+     "Epilogue: Young Forever"
+    ],
+    "rows": [
+     {
+      "song": "Save Me",
+      "album": "Young Forever",
+      "dance": true,
+      "note": "repeat",
+      "debut": false
+     },
+     {
+      "song": "Epilogue: Young Forever",
+      "album": "Young Forever",
+      "dance": false,
+      "note": "Throwback to ARMY surprising BTS in 201…",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 29,
+    "city": "Munich, Germany",
+    "date": "2026-07-11",
+    "songs": [
+     "Silver Spoon (Baepsae)",
+     "Pied Piper"
+    ],
+    "rows": [
+     {
+      "song": "Silver Spoon (Baepsae)",
+      "album": "HYYH pt. 2",
+      "dance": true,
+      "note": "repeat",
+      "debut": false
+     },
+     {
+      "song": "Pied Piper",
+      "album": "LY: Her",
+      "dance": true,
+      "note": "repeat",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 30,
+    "city": "Munich, Germany",
+    "date": "2026-07-12",
+    "songs": [
+     "Louder than bombs",
+     "Blood Sweat & Tears"
+    ],
+    "rows": [
+     {
+      "song": "Louder than bombs",
+      "album": "MOTS: 7",
+      "dance": false,
+      "note": "NEW - first time live",
+      "debut": true
+     },
+     {
+      "song": "Blood Sweat & Tears",
+      "album": "Wings",
+      "dance": true,
+      "note": "repeat",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 31,
+    "city": "Paris, France",
+    "date": "2026-07-17",
+    "songs": [
+     "Boy With Luv",
+     "Jump"
+    ],
+    "rows": [
+     {
+      "song": "Boy With Luv",
+      "album": "MOTS: Persona",
+      "dance": false,
+      "note": "First triple repeat",
+      "debut": false
+     },
+     {
+      "song": "Jump",
+      "album": "Skool Luv Affair",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 32,
+    "city": "Paris, France",
+    "date": "2026-07-18",
+    "songs": [
+     "So What",
+     "We are Bulletproof: The Eternal"
+    ],
+    "rows": [
+     {
+      "song": "So What",
+      "album": "LY: Tear",
+      "dance": false,
+      "note": "repeat",
+      "debut": false
+     },
+     {
+      "song": "We are Bulletproof: The Eternal",
+      "album": "MOTS: 7",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 33,
+    "city": "East Rutherford, NJ",
+    "date": "2026-08-01",
+    "songs": [
+     "Dis-ease",
+     "RUN"
+    ],
+    "rows": [
+     {
+      "song": "Dis-ease",
+      "album": "BE",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     },
+     {
+      "song": "RUN",
+      "album": "HYYH pt. 2",
+      "dance": true,
+      "note": "repeat",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 34,
+    "city": "East Rutherford, NJ",
+    "date": "2026-08-02",
+    "songs": [
+     "Autumn Leaves",
+     "Go Go"
+    ],
+    "rows": [
+     {
+      "song": "Autumn Leaves",
+      "album": "HYYH pt. 2",
+      "dance": false,
+      "note": "NEW - First time live in 10 years",
+      "debut": true
+     },
+     {
+      "song": "Go Go",
+      "album": "LY: Her",
+      "dance": false,
+      "note": "repeat",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 35,
+    "city": "Foxborough, MA",
+    "date": "2026-08-05",
+    "songs": [
+     "Paradise",
+     "No More Dream"
+    ],
+    "rows": [
+     {
+      "song": "Paradise",
+      "album": "LY: Tear",
+      "dance": false,
+      "note": "First time live",
+      "debut": true
+     },
+     {
+      "song": "No More Dream",
+      "album": "2 Cool 4 Skool",
+      "dance": true,
+      "note": "Almost OT7 choreo",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 36,
+    "city": "Foxborough, MA",
+    "date": "2026-08-06",
+    "songs": [
+     "Make it right",
+     "N.O"
+    ],
+    "rows": [
+     {
+      "song": "Make it right",
+      "album": "MOTS: Persona",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     },
+     {
+      "song": "N.O",
+      "album": "O!RUL8,2?",
+      "dance": true,
+      "note": "repeat",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 37,
+    "city": "Baltimore, MD",
+    "date": "2026-08-10",
+    "songs": [
+     "Telepathy",
+     "Boy In Luv"
+    ],
+    "rows": [
+     {
+      "song": "Telepathy",
+      "album": "BE",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     },
+     {
+      "song": "Boy In Luv",
+      "album": "Skool Luv Affair",
+      "dance": true,
+      "note": "",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 38,
+    "city": "Baltimore, MD",
+    "date": "2026-08-11",
+    "songs": [
+     "Just One Day",
+     "Best Of Me"
+    ],
+    "rows": [
+     {
+      "song": "Just One Day",
+      "album": "Skool Luv Affair",
+      "dance": true,
+      "note": "",
+      "debut": false
+     },
+     {
+      "song": "Best Of Me",
+      "album": "LY: Her",
+      "dance": false,
+      "note": "3rd time played",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 39,
+    "city": "Arlington TX",
+    "date": "2026-08-15",
+    "songs": [
+     "Permission To Dance",
+     "Go Go"
+    ],
+    "rows": [
+     {
+      "song": "Permission To Dance",
+      "album": "Butter",
+      "dance": true,
+      "note": "3rd time played",
+      "debut": false
+     },
+     {
+      "song": "Go Go",
+      "album": "LY: Her",
+      "dance": true,
+      "note": "3rd time played",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 40,
+    "city": "Arlington TX",
+    "date": "2026-08-16",
+    "songs": [
+     "Butterfly",
+     "DNA"
+    ],
+    "rows": [
+     {
+      "song": "Butterfly",
+      "album": "HYYH pt. 2",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     },
+     {
+      "song": "DNA",
+      "album": "LY: Her",
+      "dance": true,
+      "note": "everyone did the dance break",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 41,
+    "city": "Toronto, Canada",
+    "date": "2026-08-22",
+    "songs": [
+     "Wings",
+     "Dope"
+    ],
+    "rows": [
+     {
+      "song": "Wings",
+      "album": "YNWA",
+      "dance": false,
+      "note": "Come on wing!",
+      "debut": false
+     },
+     {
+      "song": "Dope",
+      "album": "HYYH pt. 1",
+      "dance": true,
+      "note": "Tae & JK did some of the choreo together",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 42,
+    "city": "Toronto, Canada",
+    "date": "2026-08-23",
+    "songs": [
+     "00:00 (zero o'clock)",
+     "Outro: Tear"
+    ],
+    "rows": [
+     {
+      "song": "00:00 (zero o'clock)",
+      "album": "MOTS: 7",
+      "dance": false,
+      "note": "the DJ is spinning subunit songs again!",
+      "debut": true
+     },
+     {
+      "song": "Outro: Tear",
+      "album": "LY: Tear",
+      "dance": false,
+      "note": "First time live in 7 years",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 43,
+    "city": "Chicago, IL",
+    "date": "2026-08-27",
+    "songs": [
+     "Tomorrow",
+     "Hip Hop Phile"
+    ],
+    "rows": [
+     {
+      "song": "Tomorrow",
+      "album": "Skool Luv Affair",
+      "dance": false,
+      "note": "repeat",
+      "debut": false
+     },
+     {
+      "song": "Hip Hop Phile",
+      "album": "Dark & Wild",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 44,
+    "city": "Chicago, IL",
+    "date": "2026-08-28",
+    "songs": [
+     "134340",
+     "Mikrokosmos"
+    ],
+    "rows": [
+     {
+      "song": "134340",
+      "album": "LY: Tear",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     },
+     {
+      "song": "Mikrokosmos",
+      "album": "MOTS: Persona",
+      "dance": false,
+      "note": "3rd time played",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 45,
+    "city": "Los Angeles, CA",
+    "date": "2026-09-01",
+    "songs": [
+     "Boy In Luv",
+     "Magic Shop"
+    ],
+    "rows": [
+     {
+      "song": "Boy In Luv",
+      "album": "Skool Luv Affair",
+      "dance": true,
+      "note": "3rd time played",
+      "debut": false
+     },
+     {
+      "song": "Magic Shop",
+      "album": "LY: Tear",
+      "dance": false,
+      "note": "3rd time played",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 46,
+    "city": "Los Angeles, CA",
+    "date": "2026-09-02",
+    "songs": [
+     "Love Maze",
+     "Silver Spoon (Baepsae)"
+    ],
+    "rows": [
+     {
+      "song": "Love Maze",
+      "album": "LY: Tear",
+      "dance": false,
+      "note": "Lucky girl -Yoongi to a girl with a \"DJ spin Love Maze\" sign",
+      "debut": true
+     },
+     {
+      "song": "Silver Spoon (Baepsae)",
+      "album": "HYYH pt. 2",
+      "dance": true,
+      "note": "3rd time played",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 47,
+    "city": "Los Angeles, CA",
+    "date": "2026-09-05",
+    "songs": [
+     "HOME",
+     "Pied Piper"
+    ],
+    "rows": [
+     {
+      "song": "HOME",
+      "album": "MOTS: Persona",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     },
+     {
+      "song": "Pied Piper",
+      "album": "LY: Her",
+      "dance": false,
+      "note": "3rd time played",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 48,
+    "city": "Los Angeles, CA",
+    "date": "2026-09-06",
+    "songs": [
+     "Whalien 52",
+     "Spring Day"
+    ],
+    "rows": [
+     {
+      "song": "Whalien 52",
+      "album": "HYYH pt. 2",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     },
+     {
+      "song": "Spring Day",
+      "album": "YNWA",
+      "dance": false,
+      "note": "3rd time played",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 49,
+    "city": "Bogota, Colombia",
+    "date": "2026-10-02",
+    "songs": [
+     "I'm Fine",
+     "So What"
+    ],
+    "rows": [
+     {
+      "song": "I'm Fine",
+      "album": "LY: Answer",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     },
+     {
+      "song": "So What",
+      "album": "LY: Tear",
+      "dance": false,
+      "note": "3rd time played",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 50,
+    "city": "Bogota, Colombia",
+    "date": "2026-10-03",
+    "songs": [
+     "We Are Bulletproof pt. 2",
+     "Mikrokosmos"
+    ],
+    "rows": [
+     {
+      "song": "We Are Bulletproof pt. 2",
+      "album": "2 Cool 4 Skool",
+      "dance": true,
+      "note": "repeat",
+      "debut": false
+     },
+     {
+      "song": "Mikrokosmos",
+      "album": "MOTS: Persona",
+      "dance": false,
+      "note": "4th time played",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 51,
+    "city": "Lima, Peru",
+    "date": "2026-10-07",
+    "songs": [
+     "HOME",
+     "Wings"
+    ],
+    "rows": [
+     {
+      "song": "HOME",
+      "album": "MOTS: Persona",
+      "dance": false,
+      "note": "repeat",
+      "debut": false
+     },
+     {
+      "song": "Wings",
+      "album": "YNWA",
+      "dance": false,
+      "note": "4th time played",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 52,
+    "city": "Lima, Peru",
+    "date": "2026-10-09",
+    "songs": [
+     "Paldogangsan",
+     "We are Bulletproof: The Eternal"
+    ],
+    "rows": [
+     {
+      "song": "Paldogangsan",
+      "album": "O!RUL8,2?",
+      "dance": false,
+      "note": "repeat",
+      "debut": false
+     },
+     {
+      "song": "We are Bulletproof: The Eternal",
+      "album": "MOTS: 7",
+      "dance": false,
+      "note": "repeat",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 53,
+    "city": "Lima, Peru",
+    "date": "2026-10-10",
+    "songs": [
+     "House of cards",
+     "UGH!"
+    ],
+    "rows": [
+     {
+      "song": "House of cards",
+      "album": "HYYH pt. 2",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     },
+     {
+      "song": "UGH!",
+      "album": "MOTS: 7",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 54,
+    "city": "Santiago, Chile",
+    "date": "2026-10-14",
+    "songs": [
+     "RUN",
+     "Save Me"
+    ],
+    "rows": [
+     {
+      "song": "RUN",
+      "album": "HYYH pt. 2",
+      "dance": true,
+      "note": "3rd time played",
+      "debut": false
+     },
+     {
+      "song": "Save Me",
+      "album": "Young Forever",
+      "dance": true,
+      "note": "3rd time played",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 55,
+    "city": "Santiago, Chile",
+    "date": "2026-10-16",
+    "songs": [
+     "Telepathy",
+     "Heartbeat"
+    ],
+    "rows": [
+     {
+      "song": "Telepathy",
+      "album": "BE",
+      "dance": false,
+      "note": "repeat",
+      "debut": false
+     },
+     {
+      "song": "Heartbeat",
+      "album": "BTS World",
+      "dance": false,
+      "note": "NEW - First time live",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 56,
+    "city": "Santiago, Chile",
+    "date": "2026-10-17",
+    "songs": [
+     "Jump",
+     "Spine Breaker"
+    ],
+    "rows": [
+     {
+      "song": "Jump",
+      "album": "Skool Luv Affair",
+      "dance": false,
+      "note": "repeat",
+      "debut": false
+     },
+     {
+      "song": "Spine Breaker",
+      "album": "Skool Luv Affair",
+      "dance": false,
+      "note": "repeat",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 57,
+    "city": "Buenos Aires, Argentina",
+    "date": "2026-10-21",
+    "songs": [
+     "Hold me tight",
+     "Dionysus"
+    ],
+    "rows": [
+     {
+      "song": "Hold me tight",
+      "album": "HYYH pt. 1",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     },
+     {
+      "song": "Dionysus",
+      "album": "MOTS: Persona",
+      "dance": true,
+      "note": "3rd time played",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 58,
+    "city": "Buenos Aires, Argentina",
+    "date": "2026-10-23",
+    "songs": [
+     "Attack On Bangtan",
+     "Epilogue: Young Forever"
+    ],
+    "rows": [
+     {
+      "song": "Attack On Bangtan",
+      "album": "O!RUL8,2?",
+      "dance": false,
+      "note": "repeat",
+      "debut": false
+     },
+     {
+      "song": "Epilogue: Young Forever",
+      "album": "Young Forever",
+      "dance": false,
+      "note": "repeat",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 59,
+    "city": "Buenos Aires, Argentina",
+    "date": "2026-10-24",
+    "songs": [
+     "Lost",
+     "BTS Cypher 4"
+    ],
+    "rows": [
+     {
+      "song": "Lost",
+      "album": "Wings",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     },
+     {
+      "song": "BTS Cypher 4",
+      "album": "Wings",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 60,
+    "city": "Sao Paulo, Brazil",
+    "date": "2026-10-28",
+    "songs": [
+     "Black Swan",
+     "Silver Spoon (Baepsae)"
+    ],
+    "rows": [
+     {
+      "song": "Black Swan",
+      "album": "MOTS: 7",
+      "dance": true,
+      "note": "repeat",
+      "debut": false
+     },
+     {
+      "song": "Silver Spoon (Baepsae)",
+      "album": "HYYH pt. 2",
+      "dance": true,
+      "note": "4th time played",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 61,
+    "city": "Sao Paulo, Brazil",
+    "date": "2026-10-30",
+    "songs": [
+     "Airplane pt. 2",
+     "I Need U"
+    ],
+    "rows": [
+     {
+      "song": "Airplane pt. 2",
+      "album": "LY: Tear",
+      "dance": true,
+      "note": "3rd time played",
+      "debut": false
+     },
+     {
+      "song": "I Need U",
+      "album": "HYYH pt. 1",
+      "dance": true,
+      "note": "3rd time played",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 62,
+    "city": "Sao Paulo, Brazil",
+    "date": "2026-10-31",
+    "songs": [
+     "DDAENG",
+     "BTS Cypher pt. 3: Killer"
+    ],
+    "rows": [
+     {
+      "song": "DDAENG",
+      "album": "Other",
+      "dance": false,
+      "note": "repeat",
+      "debut": false
+     },
+     {
+      "song": "BTS Cypher pt. 3: Killer",
+      "album": "Dark & Wild",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 63,
+    "city": "Kaohsiung, Taiwan",
+    "date": "2026-11-19",
+    "songs": [
+     "DNA",
+     "Answer: Love Myself"
+    ],
+    "rows": [
+     {
+      "song": "DNA",
+      "album": "LY: Her",
+      "dance": true,
+      "note": "3rd time played",
+      "debut": false
+     },
+     {
+      "song": "Answer: Love Myself",
+      "album": "LY: Answer",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     }
+    ]
+   },
+   {
+    "n": 64,
+    "city": "Kaohsiung, Taiwan",
+    "date": "2026-11-21",
+    "songs": [
+     "Sea (Hidden track)",
+     "Boy In Luv"
+    ],
+    "rows": [
+     {
+      "song": "Sea (Hidden track)",
+      "album": "LY: Her",
+      "dance": false,
+      "note": "NEW - First time live",
+      "debut": true
+     },
+     {
+      "song": "Boy In Luv",
+      "album": "Skool Luv Affair",
+      "dance": false,
+      "note": "4th time played",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 65,
+    "city": "Kaohsiung, Taiwan",
+    "date": "2026-11-22",
+    "songs": [
+     "Embarrassed",
+     "Boy With Luv"
+    ],
+    "rows": [
+     {
+      "song": "Embarrassed",
+      "album": "Dark & Wild",
+      "dance": false,
+      "note": "NEW (also known as blanket kick)",
+      "debut": true
+     },
+     {
+      "song": "Boy With Luv",
+      "album": "MOTS: Persona",
+      "dance": false,
+      "note": "4th time played",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 66,
+    "city": "Bangkok, Thailand",
+    "date": "2026-12-03",
+    "songs": [
+     "Love is not over",
+     "Boyz With Fun"
+    ],
+    "rows": [
+     {
+      "song": "Love is not over",
+      "album": "HYYH pt. 1",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     },
+     {
+      "song": "Boyz With Fun",
+      "album": "HYYH pt. 1",
+      "dance": false,
+      "note": "repeat",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 67,
+    "city": "Bangkok, Thailand",
+    "date": "2026-12-05",
+    "songs": [
+     "Pied Piper",
+     "Whalien 52",
+     "Anpanman"
+    ],
+    "rows": [
+     {
+      "song": "Pied Piper",
+      "album": "LY: Her",
+      "dance": true,
+      "note": "4th time played",
+      "debut": false
+     },
+     {
+      "song": "Whalien 52",
+      "album": "HYYH pt. 2",
+      "dance": false,
+      "note": "repeat",
+      "debut": false
+     },
+     {
+      "song": "Anpanman",
+      "album": "LY: Tear",
+      "dance": false,
+      "note": "3rd time played",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 68,
+    "city": "Bangkok, Thailand",
+    "date": "2026-12-06",
+    "songs": [
+     "24/7=Heaven",
+     "So What"
+    ],
+    "rows": [
+     {
+      "song": "24/7=Heaven",
+      "album": "Dark & Wild",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     },
+     {
+      "song": "So What",
+      "album": "LY: Tear",
+      "dance": false,
+      "note": "4th time played",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 69,
+    "city": "Kuala Lumpur, Malaysia",
+    "date": "2026-12-12",
+    "songs": [
+     "Look Here",
+     "Attack On Bangtan"
+    ],
+    "rows": [
+     {
+      "song": "Look Here",
+      "album": "Dark & Wild",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     },
+     {
+      "song": "Attack On Bangtan",
+      "album": "O!RUL8,2?",
+      "dance": false,
+      "note": "3rd time played",
+      "debut": false
+     }
+    ]
+   },
+   {
+    "n": 70,
+    "city": "Kuala Lumpur, Malaysia",
+    "date": "2026-12-13",
+    "songs": [
+     "Path (hidden track)",
+     "I Need U"
+    ],
+    "rows": [
+     {
+      "song": "Path (hidden track)",
+      "album": "2 Cool 4 Skool",
+      "dance": false,
+      "note": "NEW",
+      "debut": true
+     },
+     {
+      "song": "I Need U",
+      "album": "HYYH pt. 1",
+      "dance": true,
+      "note": "4th time played",
+      "debut": false
+     }
+    ]
+   }
+  ],
+  "cities": [
+   {
+    "city": "Seoul, South Korea",
+    "n": 6
+   },
+   {
+    "city": "Tokyo, Japan",
+    "n": 4
+   },
+   {
+    "city": "Tampa, FL",
+    "n": 6
+   },
+   {
+    "city": "El Paso, TX",
+    "n": 4
+   },
+   {
+    "city": "Mexico City, Mexico",
+    "n": 6
+   },
+   {
+    "city": "Stanford, CA",
+    "n": 6
+   },
+   {
+    "city": "Las Vegas, NV",
+    "n": 8
+   },
+   {
+    "city": "Busan, South Korea",
+    "n": 7
+   },
+   {
+    "city": "Madrid, Spain",
+    "n": 4
+   },
+   {
+    "city": "Brussels, Belgium",
+    "n": 4
+   },
+   {
+    "city": "London, UK",
+    "n": 4
+   },
+   {
+    "city": "Munich, Germany",
+    "n": 4
+   },
+   {
+    "city": "Paris, France",
+    "n": 4
+   },
+   {
+    "city": "East Rutherford, NJ",
+    "n": 4
+   },
+   {
+    "city": "Foxborough, MA",
+    "n": 4
+   },
+   {
+    "city": "Baltimore, MD",
+    "n": 4
+   },
+   {
+    "city": "Arlington TX",
+    "n": 4
+   },
+   {
+    "city": "Toronto, Canada",
+    "n": 4
+   },
+   {
+    "city": "Chicago, IL",
+    "n": 4
+   },
+   {
+    "city": "Los Angeles, CA",
+    "n": 8
+   },
+   {
+    "city": "Bogota, Colombia",
+    "n": 4
+   },
+   {
+    "city": "Lima, Peru",
+    "n": 6
+   },
+   {
+    "city": "Santiago, Chile",
+    "n": 6
+   },
+   {
+    "city": "Buenos Aires, Argentina",
+    "n": 6
+   },
+   {
+    "city": "Sao Paulo, Brazil",
+    "n": 6
+   },
+   {
+    "city": "Kaohsiung, Taiwan",
+    "n": 6
+   },
+   {
+    "city": "Bangkok, Thailand",
+    "n": 7
+   },
+   {
+    "city": "Kuala Lumpur, Malaysia",
+    "n": 4
+   }
+  ],
+  "dance": {
+   "dance": 55,
+   "no_dance": 89,
+   "unknown": 0
+  }
+ }
+}
